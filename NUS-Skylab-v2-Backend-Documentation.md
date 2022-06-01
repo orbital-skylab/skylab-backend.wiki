@@ -16,3 +16,22 @@ Skylab v2 has the intention of replacing the pre-existing [Skylab](https://nussk
 
 # Project Setup
 If you have not already setup the project on your system, please proceed to the GitHub repo and view the README's installation and startup guide on how to setup the project.
+
+***
+
+# GitHub Wiki Documentation Structure
+
+This GitHub Wiki will be divided into **3** main sections:
+
+## 1. Documentation
+
+> This section is for all documentation related to requirements and design choices of the application.
+
+## 2. Database Schemas and Routes
+
+> This section is for all documentation related to the API endpoints and database design of the server.
+
+## 3. Timeline and Workflow
+
+> This section is specifically for the initial devleopment of Skylab v2 (May 2022 - July 2022)
+
