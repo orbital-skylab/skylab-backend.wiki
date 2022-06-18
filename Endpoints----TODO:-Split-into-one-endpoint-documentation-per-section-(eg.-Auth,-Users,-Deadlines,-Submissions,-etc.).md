@@ -172,16 +172,18 @@ POST: `/api/deadlines`
 **Request Body:**
 ```
 {
- deadlines: {
+ deadline: {
    cohortYear: number
    name: string
    dueBy: dateTime
    type: enum
  }
 ```
+
+**Sample Response:
+
 ### Reading deadlines
 GET: `/api/deadlines`
-
 
 
 | Query Param | Description | Optional |
@@ -194,7 +196,7 @@ GET: `/api/deadlines`
 ```
 [
     {
-        deadlineId: 1,
+        id: 1,
         cohortYear: 2022,
         name: "Milestone 1",
         dueBy: "2022-06-18T02:42:34.564Z",
@@ -209,7 +211,7 @@ GET: `/api/deadlines/:deadlineId`
 
 ```
 {
-    deadlineId: 1,
+    id: 1,
     cohortYear: 2022,
     name: "Milestone 1",
     dueBy: "2022-06-18T02:42:34.564Z",
@@ -242,7 +244,7 @@ GET: `/api/deadlines/:deadlineId/questions`
 ```
 {
     deadline: {
-        deadlineId: 1,
+        id: 1,
         cohortYear: 2022,
         name: "Milestone 1",
         dueBy: "2022-06-18T02:42:34.564Z",
