@@ -9,3 +9,7 @@
 ### Endpoints
 - [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints)
 - [Students Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Students-Endpoints)
+- [Advisers Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Advisers-Endpoints)
+- [Mentors Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Mentors-Endpoints)
+- [Cohorts Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Cohorts-Endpoints)
+- [Deadlines Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Deadlines-Endpoints)
