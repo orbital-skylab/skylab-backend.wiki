@@ -13,8 +13,6 @@ POST: `/api/deadlines`
  }
 ```
 
-**Sample Response:
-
 ### Reading deadlines
 GET: `/api/deadlines`
 
