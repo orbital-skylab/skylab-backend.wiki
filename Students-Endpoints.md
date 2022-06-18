@@ -1,0 +1,104 @@
+### Get all students
+GET: `/api/students`
+
+**Response Body:**
+```
+{
+    students: [
+        {
+            id: number;
+            name: string;
+            email: string;
+            profilePicUrl?: string;
+            githubUrl?: string;
+            linkedinUrl?: string;
+            personalSiteUrl?: string;
+            selfIntro?: string;
+            studentId: number;
+            cohortYear: number;
+            projectId: number;
+            nusnetId: string;
+            matricNo: string;
+        }
+    ]
+}
+```
+
+### Get a single student
+GET `/api/students/:studentId`
+
+**Response Body:**
+```
+{
+    student: {
+        id: number;
+        name: string;
+        email: string;
+        profilePicUrl?: string;
+        githubUrl?: string;
+        linkedinUrl?: string;
+        personalSiteUrl?: string;
+        selfIntro?: string;
+        studentId: number;
+        cohortYear: number;
+        projectId: number;
+        nusnetId: string;
+        matricNo: string;
+    }
+}
+```
+
+### Creating a new account with Student role
+POST: `/api/users/create-student`
+
+**Request Body:**
+```
+{
+    user: {
+        email: string,
+        password?: string
+    },
+    student: {
+        matricNo: string,
+        nusnetId: string,
+        cohortYear: number,
+    }
+}
+```
+
+### Creating multiple accounts with Student role
+POST: `/api/users/create-student/batch`
+
+**Request Body:**
+```
+{
+    count: number,
+    accounts: [
+        {
+            user: {
+                email: string,
+                password?: string
+            },
+            student: {
+                matricNo: string,
+                nusnetId: string,
+                cohortYear: number,
+            }
+        }    
+    ]
+}
+```
+
+### Add a Student role to an existing account
+POST: `/api/users/:userId/student`
+
+**Request Body:**
+```
+{
+    student: {
+        matricNo: string
+        nusnetId: string,
+        cohortYear: number,       
+    }
+}
+```
