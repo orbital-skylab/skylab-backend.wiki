@@ -1,0 +1,63 @@
+### Get all mentors
+GET: `/api/mentors`
+
+**Response Body:**
+```
+{
+    mentors: [
+        {
+            id: number;
+            name: string;
+            email: string;
+            profilePicUrl?: string;
+            githubUrl?: string;
+            linkedinUrl?: string;
+            personalSiteUrl?: string;
+            selfIntro?: string;
+            mentorId: number;
+            cohortYear: number;
+            projectIds: number[];
+        }
+    ]
+}
+```
+
+### Get a single mentor
+GET: `/api/mentors/:mentorId`
+
+**Response Body:**
+```
+{
+    mentor: {
+        id: number;
+        name: string;
+        email: string;
+        profilePicUrl?: string;
+        githubUrl?: string;
+        linkedinUrl?: string;
+        personalSiteUrl?: string;
+        selfIntro?: string;
+        mentorId: number;
+        cohortYear: number;
+        projectIds: number[];
+    }
+}
+```
+
+
+### Creating a new account with Mentor role
+POST: `/api/mentors`
+
+**Request Body:**
+```
+{
+    user: {
+        email: string,
+        password?: string
+    },
+    mentor: {
+        cohortYear: number,
+        projectsIds?: number[],
+    }
+}
+```
