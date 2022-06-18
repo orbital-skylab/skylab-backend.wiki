@@ -1,6 +1,10 @@
 ### Get all mentors
 GET: `/api/mentors`
 
+| Query Params | Description | Optional |
+| -------- | -------- | --------|
+|cohortYear|Cohort year of the advisers|true|
+
 **Response Body:**
 ```
 {
