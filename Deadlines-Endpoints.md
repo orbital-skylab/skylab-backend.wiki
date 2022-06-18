@@ -11,6 +11,7 @@ POST: `/api/deadlines`
    dueBy: dateTime
    type: enum
  }
+}
 ```
 
 ### Reading deadlines
