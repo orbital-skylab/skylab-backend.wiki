@@ -48,7 +48,7 @@ GET: `/api/advisers`
 }
 ```
 
-### Create a new account with adviser role
+### Create a new account with Adviser role
 POST: `/api/users/create-adviser`
 
 **Request Body:**
@@ -57,6 +57,19 @@ POST: `/api/users/create-adviser`
     user: {
         email: string,
     },
+    adviser: {
+        cohortYear: number,
+        projectsIds?: number[],
+    }
+}
+```
+
+### Add an Adviser role to an existing account
+POST: `/api/users/:userId/adviser`
+
+**Request Body:**
+```
+{
     adviser: {
         cohortYear: number,
         projectsIds?: number[],
