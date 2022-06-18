@@ -1,0 +1,141 @@
+
+### Creating a deadline
+POST: `/api/deadlines`
+
+**Request Body:**
+```
+{
+ deadline: {
+   cohortYear: number
+   name: string
+   dueBy: dateTime
+   type: enum
+ }
+```
+
+**Sample Response:
+
+### Reading deadlines
+GET: `/api/deadlines`
+
+
+| Query Param | Description | Optional |
+| -------- | -------- | -------- |
+| cohortYear|Cohort year of the deadline| true|
+| name|Name of the deadline to do string matching|true|
+
+
+**Sample Response:**
+```
+[
+    {
+        id: 1,
+        cohortYear: 2022,
+        name: "Milestone 1",
+        dueBy: "2022-06-18T02:42:34.564Z",
+        type: "Milestone"
+    }
+]
+```
+### Reading a single deadline
+GET: `/api/deadlines/:deadlineId`
+
+**Sample Response:**
+
+```
+{
+    id: 1,
+    cohortYear: 2022,
+    name: "Milestone 1",
+    dueBy: "2022-06-18T02:42:34.564Z",
+    type: "Milestone"
+}
+```
+
+### Updating a deadline
+PUT: `/api/deadlines/:deadlineId`
+
+**Request Body:**
+```
+{
+ deadlines: {
+   name?: string
+   dueBy?: dateTime
+   type?: enum
+ }
+}
+```
+
+### Deleting a deadline
+DELETE: `/api/deadlines/:deadlineId`
+
+### Reading all questions attached to a deadline
+
+GET: `/api/deadlines/:deadlineId/questions`
+
+**Sample Response:**
+```
+{
+    deadline: {
+        id: 1,
+        cohortYear: 2022,
+        name: "Milestone 1",
+        dueBy: "2022-06-18T02:42:34.564Z",
+        type: "Milestone"
+    },
+    questions: [
+        {
+            id: 1,
+            deadlineId: 1,
+            questionNumber: 1,
+            question: "How well did this team do?",
+            desc: "Rate the team based on the quality of their README, Poster, Video, Log and Technical proof of Concept.",
+            type: "ShortAnswer"
+        },
+        {
+            id: 2,
+            deadlineId: 1,
+            questionNumber: 2,
+            question: "What would you rate this team?",
+            desc: "Please rate this team on which level of achievement the quality of their work falls under.",
+            type: "MultipleChoice",
+            options: [
+                "1 / 5 - Definitely good enough for Vostok",
+                "2 / 5 - Definitely good enough for enough for Gemini",
+            ]
+        }
+    ],
+}
+
+```
+### Replace all questions attached to a deadline
+
+POST: `/api/deadlines/:deadlineId/questions`
+
+**Sample Request Body:**
+- *(options order is implied by index)*
+```
+{
+    questions: [
+        {
+            questionNumber: 1,
+            question: "How well did this team do?",
+            desc: "Rate the team based on the quality of their README, Poster, Video, Log and Technical proof of Concept.",
+            type: "ShortAnswer"
+        },
+        {
+            questionNumber: 2,
+            question: "What would you rate this team?",
+            desc: "Please rate this team on which level of achievement the quality of their work falls under.",
+            type: "MultipleChoice",
+            options: [
+                "1 / 5 - Definitely good enough for Vostok",
+                "2 / 5 - Definitely good enough for enough for Gemini"
+            ]
+        }
+    ]
+}
+
+```
+
+___
