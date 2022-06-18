@@ -57,7 +57,6 @@ POST: `/api/users/create-mentor`
 {
     user: {
         email: string,
-        password?: string
     },
     mentor: {
         cohortYear: number,
