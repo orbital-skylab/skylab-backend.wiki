@@ -1,0 +1,73 @@
+### Get all Administrators
+GET: `/api/administrator`
+
+**Response Body:**
+```
+{
+    administrators: [
+        {
+            id: number;
+            name: string;
+            email: string;
+            profilePicUrl?: string;
+            githubUrl?: string;
+            linkedinUrl?: string;
+            personalSiteUrl?: string;
+            selfIntro?: string;
+            administratorId: number;
+            startDate: string;
+            endDate: string;    
+        }
+    ]
+}
+```
+
+### Get a single Administrator
+
+**Response Body:**
+```
+{
+    administrator: {
+        id: number;
+        name: string;
+        email: string;
+        profilePicUrl?: string;
+        githubUrl?: string;
+        linkedinUrl?: string;
+        personalSiteUrl?: string;
+        selfIntro?: string;
+        administratorId: number;
+        startDate: string;
+        endDate: string;    
+    }
+}
+```
+
+### Create a new account with Administrator role
+POST: `/api/users/create-administrator`
+
+**Request Body:**
+```
+{
+    user: {
+        email: string,
+    },
+    administrator: {
+        startDate: string;
+        endDate: string;
+    }
+}
+```
+
+### Add an Administrator role to an existing account
+POST: `/api/users/:userId/administrator`
+
+**Request Body:**
+```
+{
+    administrator: {
+        startDate: string;
+        endDate: string;
+    }
+}
+```
