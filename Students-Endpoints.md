@@ -60,7 +60,6 @@ POST: `/api/users/create-student`
 {
     user: {
         email: string,
-        password?: string
     },
     student: {
         matricNo: string,
@@ -81,7 +80,6 @@ POST: `/api/users/create-student/batch`
         {
             user: {
                 email: string,
-                password?: string
             },
             student: {
                 matricNo: string,
