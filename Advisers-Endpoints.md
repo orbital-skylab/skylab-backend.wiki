@@ -56,7 +56,6 @@ POST: `/api/users/create-adviser`
 {
     user: {
         email: string,
-        password?: string
     },
     adviser: {
         cohortYear: number,
