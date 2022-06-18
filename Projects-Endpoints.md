@@ -37,10 +37,43 @@ GET: `/api/students/:studentId/project`
 ### Get a all projects via adviser ID
 GET: `/api/advisers/:adviserId/projects`
 
+**Sample Response Body:**
+```
+[
+    {
+      id: number;
+      name: string;
+      posterUrl: string;
+      students: Student[];
+      adviser: Adviser;
+      mentor?: Mentor;
+      achievement: "Apollo";
+      cohortYear: 2022;
+    }
+]
+```
+
 ### Get a all projects via mentor ID
 GET: `/api/mentors/:mentorId/projects`
 
+**Response Body:**
+- *Refer to response boy of `/api/advisers/:adviserId/projects`
+
 ### Get all projects
+GET: `/api/projects`
+
+
+| Query Params | Description | Optional |
+| -------- | -------- | -------- |
+| cohortYear     | Cohort year of the projects      | Text     |
+| achievement     | Level of achievement of the projects      | Text     |
+| page     | Offset of the records to return (For pagination)     | Text     |
+| limit     | Limit of the records to return (For pagination)     | Text     |
+| search     | Query to search for projects via the project name, student names, adviser names, and mentor names      | Text     |
+
+
+**Response Body:**
+- *Refer to response body of `/api/advisers/:adviserId/projects`*
 
 ### Adding users to a project
 PUT: `/api/projects/users`
