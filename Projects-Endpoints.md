@@ -45,10 +45,22 @@ GET: `/api/mentors/:mentorId/projects`
 ### Adding users to a project
 PUT: `/api/projects/users`
 
+**Request Body:**
+```
+{
+    projectID: number,
+    students?: number[], // studentId
+    adviser? number, // adviserId
+    mentor?: number, // mentorId
+}
+```
+
 **Sample Request Body:**
 ```
-    projectID: "1",
+{
+    projectID: 1,
     students?: [23, 24],
     adviser? 1,
     mentor?: null,
+}
 ```
