@@ -65,3 +65,16 @@ POST: `/api/users/create-mentor`
     }
 }
 ```
+
+### Add a Mentor role to an existing account
+POST: `/api/users/:userId/mentor`
+
+**Request Body:**
+```
+{
+    mentor: {
+        cohortYear: number,
+        projectsIds?: number[],
+    }
+}
+```
