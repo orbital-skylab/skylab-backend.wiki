@@ -5,12 +5,12 @@ POST: `/api/deadlines`
 **Request Body:**
 ```
 {
- deadline: {
-   cohortYear: number
-   name: string
-   dueBy: dateTime
-   type: enum
- }
+    deadline: {
+        cohortYear: number
+        name: string
+        dueBy: dateTime
+        type: enum
+    }
 }
 ```
 
@@ -26,14 +26,16 @@ GET: `/api/deadlines`
 
 **Sample Response:**
 ```
-[
-    {
-        id: 1,
-        cohortYear: 2022,
-        name: "Milestone 1",
-        dueBy: "2022-06-18T02:42:34.564Z",
-        type: "Milestone"
-    }
+{
+    deadlines: [
+        {
+            id: 1,
+            cohortYear: 2022,
+            name: "Milestone 1",
+            dueBy: "2022-06-18T02:42:34.564Z",
+            type: "Milestone"
+        }
+    ]
 ]
 ```
 ### Reading a single deadline
@@ -57,11 +59,11 @@ PUT: `/api/deadlines/:deadlineId`
 **Request Body:**
 ```
 {
- deadlines: {
-   name?: string
-   dueBy?: dateTime
-   type?: enum
- }
+    deadline: {
+        name?: string
+        dueBy?: dateTime
+        type?: enum
+    }
 }
 ```
 
