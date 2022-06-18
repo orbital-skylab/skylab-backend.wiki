@@ -49,7 +49,7 @@ GET: `/api/auth/info`
 }
 ```
 
-### User Sign In
+### Account Sign In
 POST `/api/auth/sign-in`
 
 **Request Body:**
@@ -63,7 +63,7 @@ POST `/api/auth/sign-in`
 - *Refer to response body of `/api/auth/info`*
 
 
-### User Sign Out
+### Account Sign Out
 POST `/api/auth/sign-out`
 
 **Request Body:**
