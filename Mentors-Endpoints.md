@@ -50,7 +50,7 @@ GET: `/api/mentors/:mentorId`
 
 
 ### Creating a new account with Mentor role
-POST: `/api/mentors`
+POST: `/api/users/create-mentor`
 
 **Request Body:**
 ```
