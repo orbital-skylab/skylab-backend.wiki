@@ -1,7 +1,7 @@
 # Auth Endpoints
 
 ### Check if authenticated
-GET: `/api/auth/info`
+GET: `/api/auth/:userId/info`
 
 - Gets roles based on the latest cohort year
 
@@ -64,11 +64,6 @@ POST `/api/auth/sign-in`
 
 
 ### Account Sign Out
-POST `/api/auth/sign-out`
+GET `/api/auth/:userId/sign-out`
 
-**Request Body:**
-```
-{
-    email: string
-}
-```
+- Signs user out and clears cookies
