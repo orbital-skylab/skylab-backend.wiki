@@ -7,6 +7,7 @@ POST: `/api/deadlines`
 {
     deadline: {
         cohortYear: number
+        desc: string
         name: string
         dueBy: dateTime
         type: enum
@@ -32,6 +33,7 @@ GET: `/api/deadlines`
             id: 1,
             cohortYear: 2022,
             name: "Milestone 1",
+            desc: "This is the first Milestone",
             dueBy: "2022-06-18T02:42:34.564Z",
             type: "Milestone"
         }
@@ -48,6 +50,7 @@ GET: `/api/deadlines/:deadlineId`
     id: 1,
     cohortYear: 2022,
     name: "Milestone 1",
+    desc: "This is the first Milestone",
     dueBy: "2022-06-18T02:42:34.564Z",
     type: "Milestone"
 }
@@ -81,6 +84,7 @@ GET: `/api/deadlines/:deadlineId/questions`
         id: 1,
         cohortYear: 2022,
         name: "Milestone 1",
+        desc: "This is the first Milestone"
         dueBy: "2022-06-18T02:42:34.564Z",
         type: "Milestone"
     },
