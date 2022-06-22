@@ -5,6 +5,7 @@
 
 ### Project Organization
 - [Folder Structure](https://github.com/orbital-skylab/skylab-backend/wiki/Folder-Structure)
+- [Tech Stack](https://github.com/orbital-skylab/skylab-backend/wiki/Tech-Stack)
 
 ### Project Requirements
 - [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-backend/wiki/Non-Functional-Requirements-(NFRs))
