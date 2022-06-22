@@ -6,6 +6,9 @@
 ### Project Organization
 - 
 
+### Project Requirements
+- [Non-Functional Requirements]()
+
 ### Endpoints
 - [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints)
 - [Students Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Students-Endpoints)
