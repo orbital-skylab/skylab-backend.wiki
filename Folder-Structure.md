@@ -2,6 +2,7 @@ If you are new to the repo, do take some time reading this section in order to f
 
 ```
 /skylab-backend
+├── ./github
 ├── /prisma
 │   ├── /migrations
 │   └── schema.prisma
