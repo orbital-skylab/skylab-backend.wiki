@@ -7,7 +7,7 @@
 - 
 
 ### Project Requirements
-- [Non-Functional Requirements]()
+- [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-backend/wiki/Non-Functional-Requirements-(NFRs))
 
 ### Endpoints
 - [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints)
