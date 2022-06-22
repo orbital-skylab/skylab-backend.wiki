@@ -10,7 +10,7 @@
 - [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-backend/wiki/Non-Functional-Requirements-(NFRs))
 
 ### Endpoints
-- [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints)
+- [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints) `/api/auth`
 - [Students Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Students-Endpoints)
 - [Advisers Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Advisers-Endpoints)
 - [Mentors Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Mentors-Endpoints)
