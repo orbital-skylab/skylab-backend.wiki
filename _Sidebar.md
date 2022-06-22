@@ -1,7 +1,7 @@
 ## NUS Skylab v2 - Backend
 
 ### Introduction
-- Home
+- [Home](https://github.com/orbital-skylab/skylab-backend/wiki)
 
 ### Project Organization
 - 
