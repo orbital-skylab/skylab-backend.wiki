@@ -113,8 +113,7 @@ PUT: `/api/students/:studentId`
 {
     student: {
         matricNo?: string
-        nusnetId?: string,
-        cohortYear?: number,       
+        nusnetId?: string,    
     }
 }
 ```
