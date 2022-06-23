@@ -54,12 +54,14 @@ GET `/api/students/:studentId`
 
 ### Creating a new account with Student role
 POST: `/api/users/create-student`
+- Only admins can call this route
 
 **Request Body:**
 ```
 {
     user: {
         email: string,
+        password?: string,
     },
     student: {
         matricNo: string,
