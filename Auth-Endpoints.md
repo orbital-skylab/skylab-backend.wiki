@@ -64,6 +64,6 @@ POST `/api/auth/sign-in`
 
 
 ### Account Sign Out
-GET `/api/auth/:userId/sign-out`
+GET `/api/auth/sign-out`
 
 - Signs user out and clears cookies
