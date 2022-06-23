@@ -65,11 +65,11 @@ GET: `/api/projects`
 
 | Query Params | Description | Optional |
 | -------- | -------- | -------- |
-| cohortYear     | Cohort year of the projects      | Text     |
-| achievement     | Level of achievement of the projects      | Text     |
-| page     | Offset of the records to return (For pagination)     | Text     |
-| limit     | Limit of the records to return (For pagination)     | Text     |
-| search     | Query to search for projects via the project name, student names, adviser names, and mentor names      | Text     |
+| cohortYear     | Cohort year of the projects      | true     |
+| achievement     | Level of achievement of the projects      | true     |
+| page     | Offset of the records to return (For pagination)     | true     |
+| limit     | Limit of the records to return (For pagination)     | true     |
+| search     | Query to search for projects via the project name, student names, adviser names, and mentor names      | true     |
 
 
 **Response Body:**
