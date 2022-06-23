@@ -104,3 +104,17 @@ POST: `/api/users/:userId/student`
     }
 }
 ```
+
+### Edit a Student
+PUT: `/api/students/:studentId`
+
+**Request Body:**
+```
+{
+    student: {
+        matricNo?: string
+        nusnetId?: string,
+        cohortYear?: number,       
+    }
+}
+```
