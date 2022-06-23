@@ -65,7 +65,7 @@ GET: `/api/projects`
 
 | Query Params | Description | Optional |
 | -------- | -------- | -------- |
-| cohortYear     | Cohort year of the projects      | true     |
+| cohortYear     | Cohort year of the projects      | false     |
 | achievement     | Level of achievement of the projects      | true     |
 | page     | Offset of the records to return (For pagination)     | true     |
 | limit     | Limit of the records to return (For pagination)     | true     |
