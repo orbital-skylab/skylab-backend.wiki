@@ -75,6 +75,26 @@ GET: `/api/projects`
 **Response Body:**
 - *Refer to response body of `/api/advisers/:adviserId/projects`*
 
+### Get project ID and name by cohort
+GET: `/api/projects/lean`
+
+
+| Query Params | Description | Optional |
+| -------- | -------- | -------- |
+| cohortYear     | Cohort year of the projects      | false     |
+
+
+
+**Response Body:**
+```
+[
+    {
+      id: number;
+      name: string;
+    }
+]
+```
+
 ### Adding users to a project
 PUT: `/api/projects/users`
 
