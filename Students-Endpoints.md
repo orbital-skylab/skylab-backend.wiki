@@ -78,16 +78,36 @@ POST: `/api/users/create-student/batch`
 ```
 {
     count: number,
-    accounts: [
+    projects: [
         {
-            user: {
-                email: string,
-            },
-            student: {
-                matricNo: string,
-                nusnetId: string,
-                cohortYear: number,
-            }
+            name: string,
+            achievement: string,
+            cohortYear: number,
+            proposalPdf: string,
+            students: [
+                {
+                    user: {
+                        name: string,
+                        email: string,
+                    },
+                    student: {
+                        matricNo: string,
+                        nusnetId: string,
+                        cohortYear: number,
+                    }
+                },
+                {
+                    user: {
+                        name: string,
+                        email: string,
+                    },
+                    student: {
+                        matricNo: string,
+                        nusnetId: string,
+                        cohortYear: number,
+                    }
+                }
+            ]
         }    
     ]
 }
