@@ -12,6 +12,7 @@
 
 ### Endpoints
 - [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints) `/api/auth`
+- [Users Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Users-Endpoints) `/api/users`
 - [Students Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Students-Endpoints) `/api/students`
 - [Advisers Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Advisers-Endpoints) `/api/advisers`
 - [Mentors Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Mentors-Endpoints) `/api/mentors`
