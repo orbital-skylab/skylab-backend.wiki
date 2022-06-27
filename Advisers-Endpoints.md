@@ -58,6 +58,8 @@ POST: `/api/users/create-adviser`
         email: string,
     },
     adviser: {
+        nusnetId: string,
+        matricNo: string,
         cohortYear: number,
         projectsIds?: number[],
     }
@@ -71,6 +73,8 @@ POST: `/api/users/:userId/adviser`
 ```
 {
     adviser: {
+        nusnetId: string,
+        matricNo: string,
         cohortYear: number,
         projectsIds?: number[],
     }
