@@ -62,18 +62,3 @@ PUT: `/api/users/:userId`
 
 ### Delete a user 
 DELETE: `/api/users/:userId`
-
-**Request Body:**
-```
-{
-    user: {
-        name: string;
-        email: string;
-        profilePicUrl?: string;
-        githubUrl?: string;
-        linkedinUrl?: string;
-        personalSiteUrl?: string;
-        selfIntro?: string;
-    }
-}
-```
