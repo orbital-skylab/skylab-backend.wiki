@@ -80,3 +80,14 @@ POST: `/api/users/:userId/adviser`
     }
 }
 ```
+
+### Batch add advisers to existing users
+POST: `/api/users/attach-adviser/batch`
+
+**Request Body:**
+```
+{
+    count: number,
+    nusnetIds: string[],
+}
+```
