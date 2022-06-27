@@ -5,7 +5,7 @@ GET: `/api/users`
 | Query Params | Description | Optional |
 | -------- | -------- | -------- |
 | cohortYear     | Cohort year of the projects      | false     |
-| role     |  Users that are a specific role for the current specified cohort year (Returns all roles if unspecified)    | true     |
+| role     |  Users that are a specific role for the current specified cohort year (Returns all roles if unspecified) ["Student", "Mentor", "Adviser"]   | true     |
 | page     | Offset of the records to return (For pagination)     | true     |
 | limit     | Limit of the records to return (For pagination)     | true     |
 | search     | Query to search for users via the student names      | true     |
