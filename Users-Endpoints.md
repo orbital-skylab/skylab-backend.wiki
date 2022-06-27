@@ -48,8 +48,8 @@ PUT: `/api/users/:userId`
 ```
 {
     user: {
-        name: string;
-        email: string;
+        name?: string;
+        email?: string;
         profilePicUrl?: string;
         githubUrl?: string;
         linkedinUrl?: string;
