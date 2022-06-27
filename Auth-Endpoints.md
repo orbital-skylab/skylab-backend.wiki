@@ -1,7 +1,7 @@
 # Auth Endpoints
 
 ### Check if authenticated
-GET: `/api/auth/:userId/info`
+GET: `/api/auth/info`
 
 - Gets roles based on the latest cohort year
 
