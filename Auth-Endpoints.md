@@ -67,3 +67,43 @@ POST `/api/auth/sign-in`
 GET `/api/auth/sign-out`
 
 - Signs user out and clears cookies
+
+
+### Reset Password
+POST `/api/auth/reset-password`
+
+- Sends an email to the user with a reset password link
+- The reset password link contains the JWT token
+- The JWT token is the user ID signed with the hash of the user's current password
+
+**Request Body:**
+```
+{
+    email: string
+}
+```
+
+**Response Body:**
+```
+{
+    message: string;
+}
+```
+
+### Change Password
+POST `/api/auth/change-password`
+
+**Request Body:**
+```
+{
+    token: string;
+    newPassword: string;
+}
+```
+
+**Response Body:**
+```
+{
+    message: string;
+}
+```
