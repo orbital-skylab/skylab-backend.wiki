@@ -18,3 +18,4 @@
 - [Mentors Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Mentors-Endpoints) `/api/mentors`
 - [Cohorts Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Cohorts-Endpoints) `/api/cohorts`
 - [Deadlines Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Deadlines-Endpoints) `/api/deadlines`
+- [Projects Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Projects-Endpoints) `/api/projects`
