@@ -81,6 +81,7 @@ POST `/api/auth/reset-password`
 ```
 {
     email: string
+    origin: string
 }
 ```
 
