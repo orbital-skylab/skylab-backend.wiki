@@ -73,7 +73,7 @@ GET `/api/auth/sign-out`
 POST `/api/auth/reset-password`
 
 - Sends an email to the user with a reset password link
-- The reset password link contains the JWT token
+- The reset password link contains the JWT token and the user's id
 - The JWT token is the user ID signed with the hash of the user's current password
 
 **Request Body:**
@@ -96,6 +96,7 @@ POST `/api/auth/change-password`
 **Request Body:**
 ```
 {
+    id: string;
     token: string;
     newPassword: string;
 }
