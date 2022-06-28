@@ -74,6 +74,7 @@ POST `/api/auth/reset-password`
 
 - Sends an email to the user with a reset password link
 - The reset password link contains the JWT token and the user's id
+- Format for the reset password link is: `${frontend_route}/change-password?token={token}&id={userId}`
 - The JWT token is the user ID signed with the hash of the user's current password
 
 **Request Body:**
