@@ -58,6 +58,29 @@ POST: `/api/users/create-administrator`
     }
 }
 ```
+### Creating multiple accounts with Administrator role
+POST: `/api/users/create-administrator/batch`
+
+**Request Body:**
+
+```
+{
+    count: number
+    accounts: [
+        {
+            user: {
+                name: string
+                email: string
+                password: string | undefined // password if dev
+            },
+            administrator: {
+                startDate: DateTime,
+                endDate: DateTime
+            }
+        }
+    ]
+}
+```
 
 ### Add an Administrator role to an existing account
 POST: `/api/users/:userId/administrator`
