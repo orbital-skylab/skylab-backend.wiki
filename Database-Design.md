@@ -2,4 +2,4 @@ Skylab runs on a PostgreSQL Relational Database. If you are looking to modify th
 
 #### Entity Relationship Diagram
 
-![](https://github.com/orbital-skylab/skylab-backend/blob/staging/public/ER%20Diagram.svg)
+![](https://github.com/orbital-skylab/skylab-backend/blob/staging/public/ER%20Diagram.drawio.svg)
