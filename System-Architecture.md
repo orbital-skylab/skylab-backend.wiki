@@ -8,3 +8,9 @@ The tech stack chosen for this project is the following
 | Postgresql      | Relational database              |
 
 also known as **PERN**
+
+---
+
+## System Architecture
+
+![](https://github.com/orbital-skylab/skylab-backend/blob/staging/public/Architecture%20Diagram.drawio.svg)
