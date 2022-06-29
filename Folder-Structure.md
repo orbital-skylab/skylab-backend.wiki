@@ -30,3 +30,15 @@ If you are new to the repo, do take some time reading this section in order to f
 - The `/migrations` folder contains `.sql` files representing the migrations of the database as the schema changes
 - The `prisma.schema` file contains the schema definition of the current PostgreSQL Database
 
+#### 3. `src/`
+
+- Contains the source code powering the Skylab Backend Server
+- This directory is split into several subdirectories, with the main ones being `models`, `helpers`, and `routes`
+
+##### 3.1 `src/models/`
+
+- Contains methods that interface with the database directly
+- This involves SQL queries available via the Prisma Client (e.g. `findMany`, `delete`, `update`)
+
+
+
