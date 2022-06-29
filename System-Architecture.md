@@ -34,3 +34,9 @@ also known as **PERN**
 - The application uses a PostgreSQL databases
 - Our application also uses Prisma for Object-Relational Mapping (ORM), which enables faster and easier development without the need to write raw SQL queries. 
 - Prisma also allows for type-safe code on Typescript.
+
+#### 5. Third-Party Services
+
+1. SendInBlue
+
+Our application uses the SendInBlue email service to send emails. This includes password reset emails, notifications, and other emails that are sent to users of Skylab.
