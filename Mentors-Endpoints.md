@@ -77,3 +77,26 @@ POST: `/api/users/:userId/mentor`
     }
 }
 ```
+
+### Creating multiple accounts with Mentor role
+POST: `/api/users/create-mentor/batch`
+
+**Request Body:**
+
+```
+{
+    count: number
+    accounts: [
+        {
+            user: {
+                name: string
+                email: string
+                password: string | undefined // password if dev
+            },
+            mentor: {
+                cohortYear: number,
+            }
+        }
+    ]
+}
+```
