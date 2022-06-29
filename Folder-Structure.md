@@ -35,10 +35,27 @@ If you are new to the repo, do take some time reading this section in order to f
 - Contains the source code powering the Skylab Backend Server
 - This directory is split into several subdirectories, with the main ones being `models`, `helpers`, and `routes`
 
-##### 3.1 `src/models/`
+#### 3.1 `src/models/`
 
 - Contains methods that interface with the database directly
-- This involves SQL queries available via the Prisma Client (e.g. `findMany`, `delete`, `update`)
+- This involves generic implementations of SQL queries available via the Prisma Client (e.g. `findMany`, `delete`, `update`)
+- Helper methods interface with these methods using Prisma arguments that tailor the output to the specific use cases.
+
+#### 3.2 `src/helpers/`
+
+- Contains helper methods that are specific to each use case
+
+#### 3.3 `src/routes/`
+
+- Contains the Express routes that are exposed to the client
+- More information on the HTTP Request Documentation is available in the **Endpoints** section of the GitHub Wiki
+
+#### 3.4 `src/utils`
+
+- Contains utility files that are used throughout the application
+1. `ApiResponseWrapper.ts`: Abstracts the Express Response functionality for easier handling
+2. `HTTP_Status_Codes.ts`: A library of HTTP Status Codes to ensure consistency throughout the application
+3. `Emails.ts`: Constants used by our SendInBlue Email Service
 
 
 
