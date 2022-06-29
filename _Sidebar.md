@@ -16,6 +16,7 @@
 - [Students Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Students-Endpoints) `/api/students`
 - [Advisers Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Advisers-Endpoints) `/api/advisers`
 - [Mentors Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Mentors-Endpoints) `/api/mentors`
+- [Administators Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Administrator-Endpoints) `/api/administrators`
 - [Cohorts Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Cohorts-Endpoints) `/api/cohorts`
 - [Deadlines Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Deadlines-Endpoints) `/api/deadlines`
 - [Projects Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Projects-Endpoints) `/api/projects`
