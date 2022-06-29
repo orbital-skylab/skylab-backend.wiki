@@ -81,6 +81,31 @@ POST: `/api/users/:userId/adviser`
 }
 ```
 
+### Creating multiple accounts with Adviser role
+POST: `/api/users/create-adviser/batch`
+
+**Request Body:**
+
+```
+{
+    count: number
+    accounts: [
+        {
+            user: {
+                name: string
+                email: string
+                password: string | undefined // password if dev
+            },
+            adviser: {
+                cohortYear: number,
+                nusnetId: string,
+                matricNo: string
+            }
+        }
+    ]
+}
+```
+
 ### Batch add advisers to existing users
 POST: `/api/users/attach-adviser/batch`
 
