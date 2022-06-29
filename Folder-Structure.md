@@ -57,5 +57,10 @@ If you are new to the repo, do take some time reading this section in order to f
 2. `HTTP_Status_Codes.ts`: A library of HTTP Status Codes to ensure consistency throughout the application
 3. `Emails.ts`: Constants used by our SendInBlue Email Service
 
+#### 3.5 `src/errors`
+
+- Contains custom error files that are used throughout the application
+1. `SkylabError.ts` is a custom error wrapper that allows HTTP status codes and error metadata to be passed alongside error information.
+
 
 
