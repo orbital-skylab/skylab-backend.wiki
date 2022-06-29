@@ -8,7 +8,7 @@ Skylab runs on a PostgreSQL Relational Database. If you are looking to modify th
 
 #### Design Decisions
 
-1. One-to-Many Relationship Between `User` and `Student/Mentor/Adviser/Administrator`
+1. One-to-Many Relationship Between `User` and `Student`/`Mentor`/`Adviser`/`Administrator`
 
 Due to the nature of Orbital, one `User` might have different roles depending on the `Cohort` that they are in. For example, while a `User` might have been a `Student` in the `Cohort` of 2022, they might come back as an `Adviser` in 2023. Hence, we enforced a One-to-Many relationship between `User` and the different roles available in Orbital.
 
