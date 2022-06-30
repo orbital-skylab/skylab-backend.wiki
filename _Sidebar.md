@@ -5,10 +5,11 @@
 
 ### Project Organization
 - [Folder Structure](https://github.com/orbital-skylab/skylab-backend/wiki/Folder-Structure)
-- [Tech Stack](https://github.com/orbital-skylab/skylab-backend/wiki/Tech-Stack)
 
 ### Project Requirements
 - [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-backend/wiki/Non-Functional-Requirements-(NFRs))
+- [System Architecture](https://github.com/orbital-skylab/skylab-backend/wiki/System-Architecture)
+- [Database Design](https://github.com/orbital-skylab/skylab-backend/wiki/Database-Design)
 
 ### Endpoints
 - [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints) `/api/auth`
