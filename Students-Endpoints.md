@@ -75,7 +75,7 @@ PUT: `/api/students/:studentId`
 }
 ```
 
-### Creating a new account with Student role
+### Creating a new User with the Student Role
 POST: `/api/students`
 - Only admins can call this route
 
@@ -95,7 +95,7 @@ POST: `/api/students`
 }
 ```
 
-### Creating multiple accounts with Student role
+### Creating Multiple Users with the Student Role
 POST: `/api/students/batch`
 
 **Request Body:**
