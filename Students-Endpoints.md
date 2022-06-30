@@ -61,6 +61,10 @@ GET `/api/students/:studentId`
 ### Edit a Student
 PUT: `/api/students/:studentId`
 
+| Request Params | Description |
+| -------- | -------- | 
+|studentId|ID of Student in the Student table|
+
 **Request Body:**
 ```
 {
