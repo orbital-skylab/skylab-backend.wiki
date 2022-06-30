@@ -58,6 +58,19 @@ GET `/api/students/:studentId`
 }
 ```
 
+### Edit a Student
+PUT: `/api/students/:studentId`
+
+**Request Body:**
+```
+{
+    student: {
+        matricNo?: string
+        nusnetId?: string,    
+    }
+}
+```
+
 ### Creating a new account with Student role
 POST: `/api/students`
 - Only admins can call this route
@@ -135,15 +148,4 @@ POST: `/api/users/:userId/student`
 }
 ```
 
-### Edit a Student
-PUT: `/api/students/:studentId`
 
-**Request Body:**
-```
-{
-    student: {
-        matricNo?: string
-        nusnetId?: string,    
-    }
-}
-```
