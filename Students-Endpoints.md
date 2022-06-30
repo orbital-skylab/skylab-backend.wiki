@@ -75,7 +75,7 @@ POST: `/api/students/`
 ```
 
 ### Creating multiple accounts with Student role
-POST: `/api/users/create-student/batch`
+POST: `/api/students/batch`
 
 **Request Body:**
 ```
