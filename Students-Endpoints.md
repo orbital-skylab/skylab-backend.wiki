@@ -55,7 +55,7 @@ GET `/api/students/:studentId`
 ```
 
 ### Creating a new account with Student role
-POST: `/api/students/`
+POST: `/api/students`
 - Only admins can call this route
 
 **Request Body:**
