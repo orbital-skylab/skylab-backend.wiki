@@ -67,7 +67,7 @@ POST: `/api/users/create-student`
         matricNo: string,
         nusnetId: string,
         cohortYear: number,
-        projectId: number,
+        projectId: number?,
     }
 }
 ```
