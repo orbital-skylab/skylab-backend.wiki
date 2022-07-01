@@ -4,6 +4,8 @@ GET: `/api/advisers`
 | Query Params | Description | Optional |
 | -------- | -------- | --------|
 |cohortYear|Cohort year of the advisers|true|
+|page|Page number to retrieve|true|
+|limit|Number of records to retrieve|true|
 
 
 **Response Body:**
