@@ -29,6 +29,10 @@ GET: `/api/administrators`
 
 ### Get a single Administrator
 
+| Request Params | Description |
+| -------- | -------- | 
+|adminID|ID of Administrator in the Student table|
+
 **Response Body:**
 ```
 {
