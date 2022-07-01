@@ -1,5 +1,5 @@
 ### Get all Administrators
-GET: `/api/administrator`
+GET: `/api/administrators`
 
 | Query Params | Description | Optional |
 | -------- | -------- | --------|
