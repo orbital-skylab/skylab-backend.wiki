@@ -53,7 +53,7 @@ GET: `/api/administrators`
 ```
 
 ### Create a new account with Administrator role
-POST: `/api/users/create-administrator`
+POST: `/api/administrator`
 
 **Request Body:**
 ```
@@ -68,7 +68,7 @@ POST: `/api/users/create-administrator`
 }
 ```
 ### Creating multiple accounts with Administrator role
-POST: `/api/users/create-administrator/batch`
+POST: `/api/administrator/batch`
 
 **Request Body:**
 
