@@ -74,7 +74,7 @@ POST: `/api/advisers`
 ```
 
 ### Creating multiple accounts with Adviser role
-POST: `/api/users/create-adviser/batch`
+POST: `/api/advisers/batch`
 
 **Request Body:**
 
