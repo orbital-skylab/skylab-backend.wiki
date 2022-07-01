@@ -32,6 +32,10 @@ GET: `/api/mentors`
 ### Get a single mentor
 GET: `/api/mentors/:mentorId`
 
+| Request Params | Description |
+| -------- | -------- | 
+|mentorId|ID of Mentor in the Student table|
+
 **Response Body:**
 ```
 {
@@ -53,7 +57,7 @@ GET: `/api/mentors/:mentorId`
 
 
 ### Creating a new account with Mentor role
-POST: `/api/users/create-mentor`
+POST: `/api/mentors`
 
 **Request Body:**
 ```
@@ -68,21 +72,8 @@ POST: `/api/users/create-mentor`
 }
 ```
 
-### Add a Mentor role to an existing account
-POST: `/api/users/:userId/mentor`
-
-**Request Body:**
-```
-{
-    mentor: {
-        cohortYear: number,
-        projectsIds?: number[],
-    }
-}
-```
-
 ### Creating multiple accounts with Mentor role
-POST: `/api/users/create-mentor/batch`
+POST: `/api/mentors/batch`
 
 **Request Body:**
 
@@ -103,3 +94,18 @@ POST: `/api/users/create-mentor/batch`
     ]
 }
 ```
+
+### Add a Mentor role to an existing account
+POST: `/api/users/:userId/mentor`
+
+**Request Body:**
+```
+{
+    mentor: {
+        cohortYear: number,
+        projectsIds?: number[],
+    }
+}
+```
+
+
