@@ -56,7 +56,7 @@ GET: `/api/advisers/:adviserId`
 ```
 
 ### Create a new account with Adviser role
-POST: `/api/users/create-adviser`
+POST: `/api/advisers`
 
 **Request Body:**
 ```
