@@ -115,7 +115,7 @@ GET: `/api/deadlines/:deadlineId/questions`
 ```
 ### Replace all questions attached to a deadline
 
-POST: `/api/deadlines/:deadlineId/questions`
+PUT: `/api/deadlines/:deadlineId/questions`
 
 **Sample Request Body:**
 - *(options order is implied by index)*
