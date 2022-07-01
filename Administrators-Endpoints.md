@@ -1,6 +1,11 @@
 ### Get all Administrators
 GET: `/api/administrator`
 
+| Query Params | Description | Optional |
+| -------- | -------- | --------|
+|page|Page number to retrieve|true|
+|limit|Number of records to retrieve|true|
+
 **Response Body:**
 ```
 {
