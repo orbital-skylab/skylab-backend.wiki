@@ -3,7 +3,7 @@ GET: `/api/students`
 
 | Query Params | Description | Optional |
 | -------- | -------- | --------|
-|cohortYear|Cohort year of the advisers|true|
+|cohortYear|Cohort year of the students|true|
 |page|Page number to retrieve|true|
 |limit|Number of records to retrieve|true|
 
