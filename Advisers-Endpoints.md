@@ -73,21 +73,6 @@ POST: `/api/advisers`
 }
 ```
 
-### Add an Adviser role to an existing account
-POST: `/api/users/:userId/adviser`
-
-**Request Body:**
-```
-{
-    adviser: {
-        nusnetId: string,
-        matricNo: string,
-        cohortYear: number,
-        projectsIds?: number[],
-    }
-}
-```
-
 ### Creating multiple accounts with Adviser role
 POST: `/api/users/create-adviser/batch`
 
@@ -110,6 +95,21 @@ POST: `/api/users/create-adviser/batch`
             }
         }
     ]
+}
+```
+
+### Add an Adviser role to an existing account
+POST: `/api/users/:userId/adviser`
+
+**Request Body:**
+```
+{
+    adviser: {
+        nusnetId: string,
+        matricNo: string,
+        cohortYear: number,
+        projectsIds?: number[],
+    }
 }
 ```
 
