@@ -28,6 +28,7 @@ GET: `/api/advisers`
 ```
 
 ### Get a single adviser
+GET: `/api/advisers/:adviserId`
 
 **Response Body:**
 ```
