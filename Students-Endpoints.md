@@ -35,7 +35,7 @@ GET `/api/students/:studentId`
 
 | Request Params | Description |
 | -------- | -------- | 
-|adviserID|ID of Adviser in the Adviser table|
+|studentID|ID of Student in the Student table|
 
 **Response Body:**
 ```
