@@ -30,6 +30,10 @@ GET: `/api/advisers`
 ### Get a single adviser
 GET: `/api/advisers/:adviserId`
 
+| Request Params | Description |
+| -------- | -------- | 
+|adviserID|ID of Adviser in the Adviser table|
+
 **Response Body:**
 ```
 {
