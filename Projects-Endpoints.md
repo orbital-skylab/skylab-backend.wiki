@@ -25,7 +25,6 @@ GET: `/api/students/:studentId/project`
 {
   id: number;
   name: string;
-  posterUrl: string;
   students: Student[];
   adviser: Adviser;
   mentor?: Mentor;
@@ -43,7 +42,6 @@ GET: `/api/advisers/:adviserId/projects`
     {
       id: number;
       name: string;
-      posterUrl: string;
       students: Student[];
       adviser: Adviser;
       mentor?: Mentor;
