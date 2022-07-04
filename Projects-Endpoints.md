@@ -93,25 +93,30 @@ GET: `/api/projects/lean`
 ]
 ```
 
-### Adding users to a project
-PUT: `/api/projects/users`
+### Editing a project
+PUT: `/api/projects/:projectId`
 
 **Request Body:**
 ```
 {
-    projectID: number,
+    name?: string,
+    achievement?: LEVEL_OF_ACHIEVEMENT,
     students?: number[], // studentId
     adviser? number, // adviserId
     mentor?: number, // mentorId
 }
 ```
 
-**Sample Request Body:**
+**Sample Response Body:**
 ```
 {
-    projectID: 1,
-    students?: [23, 24],
-    adviser? 1,
-    mentor?: null,
+    id: number,
+    name: string,
+    proposalPdf: string,
+    achievement: string,
+    cohortYear: number,
+    students?: Student[], (flattened)
+    adviser? Adviser,
+    mentor?: Mentor,
 }
 ```
