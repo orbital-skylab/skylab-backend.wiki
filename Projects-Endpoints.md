@@ -101,6 +101,7 @@ PUT: `/api/projects/:projectId`
 {
     name?: string,
     achievement?: LEVEL_OF_ACHIEVEMENT,
+    proposalPdf?: string,
     students?: number[], // studentId
     adviser? number, // adviserId
     mentor?: number, // mentorId
