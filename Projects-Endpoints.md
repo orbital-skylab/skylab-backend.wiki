@@ -33,22 +33,30 @@ GET: `/api/students/:studentId/project`
 }
 ```
 
-### Get a all projects via adviser ID
+### Get a all projects via adviser ID (Grouped by evaluation groups)
 GET: `/api/advisers/:adviserId/projects`
 
-**Sample Response Body:**
+**Response Body:**
 ```
-[
-    {
-      id: number;
-      name: string;
-      students: Student[];
-      adviser: Adviser;
-      mentor?: Mentor;
-      achievement: "Apollo";
-      cohortYear: 2022;
-    }
-]
+{
+    groups: [
+        {
+            groupId: number;
+            projects: [
+                {
+                  id: number;
+                  name: string;
+                  students: Student[];
+                  adviser: Adviser;
+                  mentor?: Mentor;
+                  achievement: LEVEL_OF_ACHIEVEMENT;
+                  cohortYear: number;
+                }
+            ]
+        }
+    
+    ]
+}
 ```
 
 ### Get a all projects via mentor ID
