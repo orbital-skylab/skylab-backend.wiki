@@ -7,8 +7,19 @@ GET: `/api/groups/adviser/:adviserId`
     groups: [
         {
             groupId: number;
-            projects: Project[];
+            projects: [
+                {
+                  id: number;
+                  name: string;
+                  students: Student[];
+                  adviser: Adviser;
+                  mentor?: Mentor;
+                  achievement: LEVEL_OF_ACHIEVEMENT;
+                  cohortYear: number;
+                }
+            ]
         }
+    
     ]
 }
 ```
