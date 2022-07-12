@@ -122,7 +122,6 @@ PUT: `/api/deadlines/:deadlineId/questions`
 - *(questions order is implied by index)*
 - *(options order is implied by index)*
 ```
-```
 {
     sections: [
         {
@@ -168,7 +167,6 @@ PUT: `/api/deadlines/:deadlineId/questions`
     
     ]
 }
-```
 ```
 
 ___
