@@ -118,29 +118,57 @@ GET: `/api/deadlines/:deadlineId/questions`
 PUT: `/api/deadlines/:deadlineId/questions`
 
 **Sample Request Body:**
+- *(sections order is implied by index)*
+- *(questions order is implied by index)*
 - *(options order is implied by index)*
 ```
+```
 {
-    questions: [
+    sections: [
         {
-            questionNumber: 1,
-            question: "How well did this team do?",
-            desc: "Rate the team based on the quality of their README, Poster, Video, Log and Technical proof of Concept.",
-            type: "ShortAnswer"
-        },
+            name: "Poster Evaluation",
+            desc: "How good is this team's poster submission?"
+            questions: [
+                {
+                    question: "How well did this team do?",
+                    desc: "Rate the team based on ...",
+                    type: "ShortAnswer"
+                },
+                {
+                    question: "What would you rate this team?",
+                    desc: "Please rate this team on ...",
+                    type: "MultipleChoice",
+                    options: [
+                        "1 / 5 - Good enough for Vostok",
+                        "2 / 5 - Good enough for enough for Gemini"
+                    ]
+                }
+            ]
+        }, 
         {
-            questionNumber: 2,
-            question: "What would you rate this team?",
-            desc: "Please rate this team on which level of achievement the quality of their work falls under.",
-            type: "MultipleChoice",
-            options: [
-                "1 / 5 - Definitely good enough for Vostok",
-                "2 / 5 - Definitely good enough for enough for Gemini"
+            name: "Video Evaluation",
+            desc: "How good is this team's video submission?",
+            questions: [
+                {
+                    question: "How well did this team do?",
+                    desc: "Rate the team based on ...",
+                    type: "ShortAnswer"
+                },
+                {
+                    question: "What would you rate this team?",
+                    desc: "Please rate this team on ...",
+                    type: "MultipleChoice",
+                    options: [
+                        "1 / 5 - Good enough for Vostok",
+                        "2 / 5 - Good enough for enough for Gemini"
+                    ]
+                }
             ]
         }
+    
     ]
 }
-
+```
 ```
 
 ___
