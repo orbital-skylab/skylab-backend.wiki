@@ -26,6 +26,7 @@ GET: `/api/dashboard/student/:studentId/deadlines`
             submission?: { // Only exists if a draft OR a submission has been created
                 id: number;
                 updatedAt: string; // ISO 8601
+                isDraft: boolean;
             }
 
             
