@@ -33,11 +33,45 @@ GET: `/api/students/:studentId/project`
 }
 ```
 
-### Get a all projects via mentor ID
+### Get all projects via adviser ID
+GET: `/api/advisers/:adviserId/projects`
+
+**Response Body:**
+```
+{
+  projects: [
+    id: number;
+    name: string;
+    proposalPdf: string;
+    students: Student[];
+    adviser: Adviser;
+    mentor?: Mentor;
+    achievement: LEVEL_OF_ACHIEVEMENT;
+    cohortYear: number;
+    groupId: number;
+  ]
+}
+```
+
+### Get all projects via mentor ID
 GET: `/api/mentors/:mentorId/projects`
 
 **Response Body:**
-- *Refer to response boy of `/api/advisers/:adviserId/projects`
+```
+{
+  projects: [
+    id: number;
+    name: string;
+    proposalPdf: string;
+    students: Student[];
+    adviser: Adviser;
+    mentor?: Mentor;
+    achievement: LEVEL_OF_ACHIEVEMENT;
+    cohortYear: number;
+    groupId: number;
+  ]
+}
+```
 
 ### Get all projects
 GET: `/api/projects`
