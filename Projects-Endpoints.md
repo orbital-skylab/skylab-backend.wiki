@@ -18,7 +18,7 @@ POST: `/api/projects`
 ```
 
 ### Get a single project via student ID
-GET: `/api/students/:studentId/project`
+GET: `/api/projects/student/:studentId`
 
 **Sample Response Body:**
 ```
@@ -34,7 +34,7 @@ GET: `/api/students/:studentId/project`
 ```
 
 ### Get all projects via adviser ID
-GET: `/api/advisers/:adviserId/projects`
+GET: `/api/projects/adviser/:adviserId`
 
 **Response Body:**
 ```
@@ -54,7 +54,7 @@ GET: `/api/advisers/:adviserId/projects`
 ```
 
 ### Get all projects via mentor ID
-GET: `/api/mentors/:mentorId/projects`
+GET: `/api/projects/mentor/:mentorId`
 
 **Response Body:**
 ```
@@ -76,7 +76,6 @@ GET: `/api/mentors/:mentorId/projects`
 ### Get all projects
 GET: `/api/projects`
 
-
 | Query Params | Description | Optional |
 | -------- | -------- | -------- |
 | cohortYear     | Cohort year of the projects      | false     |
@@ -91,7 +90,6 @@ GET: `/api/projects`
 
 ### Get project ID and name by cohort
 GET: `/api/projects/lean`
-
 
 | Query Params | Description | Optional |
 | -------- | -------- | -------- |
