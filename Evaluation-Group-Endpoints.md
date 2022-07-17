@@ -31,7 +31,7 @@ POST: `/api/groups`
 ```
 {
     adviser: number; //adviserIid
-    projects: number[]; // projectId
+    projects?: number[]; // projectId
 }
 ```
 
