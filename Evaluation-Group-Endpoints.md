@@ -30,8 +30,8 @@ POST: `/api/groups`
 **Request Body:**
 ```
 {
-    adviser: number; //adviserIid
-    projects?: number[]; // projectId
+    adviserId: number; //adviserIid
+    projects: number[]; // projectId
 }
 ```
 
