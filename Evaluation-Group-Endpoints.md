@@ -30,19 +30,16 @@ POST: `/api/groups`
 **Request Body:**
 ```
 {
-    projects: number; // projectId
+    adviser: number; //adviserIid
+    projects: number[]; // projectId
 }
 ```
 
 **Response Body:**
 ```
 {
-    groups: [
-        {
-            groupId: number;
-            projects: Project[]
-        }
-    ]
+    group: {
+    }
 }
 ```
 
