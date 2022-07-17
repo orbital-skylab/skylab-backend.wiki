@@ -22,3 +22,4 @@
 - [Deadlines Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Deadlines-Endpoints) `/api/deadlines`
 - [Projects Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Projects-Endpoints) `/api/projects`
 - [Dashboard Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Dashboard-Endpoints) `/api/dashboard`
+- [Evaluation Group Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Evaluation-Group-Endpoints) `/api/groups`
