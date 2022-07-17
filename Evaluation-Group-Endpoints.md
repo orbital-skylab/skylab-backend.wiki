@@ -6,7 +6,7 @@ GET: `/api/groups/adviser/:adviserId`
 {
     groups: [
         {
-            groupId: number;
+            id: number;
             projects: [
                 {
                   id: number;
