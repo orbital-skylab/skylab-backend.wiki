@@ -8,10 +8,10 @@ GET: `/api/submissions/:submissionId`
     deadlineId: number;
     isDraft: true;
     answers: Answer[];
-    fromProjectId?: number;
-    fromUserId?: number;
-    toProjectId?: number;
-    toUserId?: number;
+    fromProject?: Project;
+    fromUser?: User;
+    toProject?: Project;
+    toUser?: User;
 }
 ```
 
