@@ -4,20 +4,6 @@ GET: `/api/submissions/:submissionId`
 **Response Body:**
 ```
 {
-    submissionId: number;
-    deadlineId: number;
-    isDraft: true;
-    answers: Answer[];
-    fromProjectId?: number;
-    fromUserId?: number;
-    toProjectId?: number;
-    toUserId?: number;
-}
-```
-
-**Suggested Response Body by Rayner:**
-```
-{
     submission: {
         submissionId: number;
         deadline: Deadline;
