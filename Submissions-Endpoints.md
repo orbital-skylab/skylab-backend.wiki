@@ -15,6 +15,22 @@ GET: `/api/submissions/:submissionId`
 }
 ```
 
+**Suggested Response Body by Rayner:**
+```
+{
+    submission: {
+        submissionId: number;
+        deadline: Deadline;
+        isDraft: true;
+        answers: Answer[];
+        fromProjectId?: number;
+        fromUserId?: number;
+        toProjectId?: number;
+        toUserId?: number;
+    }
+}
+```
+
 ### Create a new submission
 POST: `/api/submissions/`
 
