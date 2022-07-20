@@ -21,6 +21,7 @@ GET: `/api/submissions/:submissionId`
     submission: {
         submissionId: number;
         deadline: Deadline;
+        sections: Section[];
         isDraft: true;
         answers: Answer[];
         fromProject?: Project;
