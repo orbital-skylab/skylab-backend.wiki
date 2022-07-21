@@ -18,6 +18,7 @@ GET: `/api/dashboard/student/:studentId/deadlines`
             toProject?: { // Only applicable for type 'Evaluation' and 'Feedback'
                 id: number;
                 name: string;
+                submissionId?: number; // Exists when project has made a submission for the specified deadline
             },
             toUser?: {// Only applicable for type 'Feedback'
                 id: number;
