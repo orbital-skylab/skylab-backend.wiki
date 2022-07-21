@@ -28,38 +28,7 @@ GET: `/api/dashboard/student/:studentId/deadlines`
                 id: number;
                 updatedAt: string; // ISO 8601
                 isDraft: boolean;
-            }
-
-            
-        }
-    ]
-}
-```
-
-### Get peer milestone submissions via a student ID
-GET: `/api/dashboard/student/:studentId/milestones`
-
-**Response Body:**
-```
-{
-    deadlines: [
-        {
-            deadline: {
-                id: number;
-                name: string;
-                type: 'Milestone',
-                dueBy: string; // ISO 8601
-            },
-            submissions: [
-                {
-                    submissionId: number,
-                    fromProject: {
-                        id: number;
-                        name: string;
-                    },
-                    updatedAt: string; // ISO 8601
-                }    
-            ]
+            }       
         }
     ]
 }
@@ -111,12 +80,13 @@ GET: `/api/dashboard/adviser/:adviserId/deadlines`
             deadline: {
                 name: string;
                 id: number;
-                type: 'Evaluation';
+                type: 'Evaluation' | 'Feedback';
                 dueBy: string; // ISO 8601
             },
             toProject: {
                 id: number;
                 name: string;
+                submissionId?: number; // Exists when project has made a submission for the specified deadline
             },
             submission?: { // Only exists if a draft OR a submission has been created
                 id: number;
