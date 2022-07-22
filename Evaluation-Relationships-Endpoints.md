@@ -27,6 +27,18 @@ Response Body:
 }
 ```
 
+### Create Many Evaluation Relations (via Group)
+
+POST: `/api/relations/group`
+
+Request Body:
+```
+{
+    projectIds: number[];
+}
+```
+
+
 ### Get Evaluation Relations (with Filter)
 
 GET: `/api/relations`
