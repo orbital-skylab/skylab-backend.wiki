@@ -46,7 +46,6 @@ Response:
     toProject?: { // if "to" is supplied
     
     },
-    adviser: Adviser,
     relations: EvaluationRelation[] // see below
 }
 ```
@@ -59,6 +58,7 @@ Response:
     toProjectId: number;
     fromProject?: Project; // included if no singular "from" was supplied
     toProject?: Project; // included if no singular "to" was supplied
+    adviser: Adviser;
 }
 ```
 
