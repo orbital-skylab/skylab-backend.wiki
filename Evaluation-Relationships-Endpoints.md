@@ -1,76 +1,126 @@
-### Get all evaluation groups with project data via Adviser ID
-GET: `/api/groups/adviser/:adviserId`
+### Create an Evaluation Relation
 
-**Response Body:**
+POST: `/api/relations`
+
+Request Body:
+
 ```
 {
-    groups: [
-        {
-            id: number;
-            projects: [
-                {
-                  id: number;
-                  name: string;
-                  students: Student[];
-                  adviser: Adviser;
-                  mentor?: Mentor;
-                  achievement: LEVEL_OF_ACHIEVEMENT;
-                  cohortYear: number;
-                }
-            ]
-        }
-    
-    ]
-}
-```
-
-### Create an evaluation group
-POST: `/api/groups`
-
-**Request Body:**
-```
-{
-    adviserId: number; //adviserIid
-    projects: number[]; // projectId
-}
-```
-
-**Response Body:**
-```
-{
-    group: {
+    relation: {
+        fromProjectId: number;
+        toProjectId: number;
     }
 }
 ```
 
-### Edit an evaluation group
-PUT: `/api/groups/:groupId`
+Response Body:
 
-**Request Body:**
 ```
 {
-    projects: number; // projectId
+    relation: {
+        id: number; // New Evaluation Relation ID
+        fromProjectId: number;
+        toProjectId: number;
+        fromProject: Project;
+        toProject: Project;
+    }
 }
 ```
 
-**Response Body:**
+### Get Evaluation Relations (with Filter)
+
+GET: `/api/relations`
+
+| Query Param | description | Optional |
+| -------- | -------- | -------- |
+| from     | Project ID of the Project in the From field of the relation     | true     |
+| to     | Project ID of the Project in the To field of the relation      | true     |
+
+Response:
+
 ```
 {
-    groups: [
-        {
-            groupId: number;
-            projects: Project[]
-        }
-    ]
+    fromProject?: { // if "from" is supplied
+    
+    },
+    toProject?: { // if "to" is supplied
+    
+    },
+    relations: EvaluationRelation[] // see below
 }
 ```
 
-### Delete an evaluation group
-DELETE: `/api/groups/:groupId`
-
-**Response Body:**
+##### Evaluation Relation Data:
 ```
 {
-    message: string;
+    id: number;
+    fromProjectId: number;
+    toProjectId: number;
+    fromProject?: Project; // included if no singular "from" was supplied
+    toProject?: Project; // included if no singular "to" was supplied
+}
+```
+
+### Get Evaluation Relations under an Adviser
+
+GET: `/api/relations/adviser/:adviserId`
+| Query Param | description | Optional |
+| -------- | -------- | -------- |
+| adviserId     | Adviser ID of the projects to retrieve evaluation relations for    | false     |
+
+Response Body:
+```
+{
+    relations: EvaluationRelation[]
+}
+```
+
+##### Evaluation Relation Data:
+```
+{
+    id: number;
+    fromProjectId: number;
+    toProjectId: number;
+}
+```
+
+### Delete Evaluation Relation by Relation ID
+
+DELETE: `/api/relations/:relationId`
+
+Response Body:
+```
+{
+    relation: {
+        id: number;
+        fromProjectId: number;
+        toProjectId: number;
+    }
+}
+```
+
+### Delete Evaluation Relations under an Adviser
+
+DELETE: `api/relations/adviser/:adviserId`
+
+Response Body:
+```
+{
+    relations: {
+        count: number;
+    }
+}
+```
+
+### Delete Evaluation Relations of a Project
+
+DELETE: `api/relations/project/:projectId`
+
+Response Body:
+```
+{
+    relations: {
+        count: number;
+    }
 }
 ```
