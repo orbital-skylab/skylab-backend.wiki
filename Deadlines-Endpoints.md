@@ -11,7 +11,7 @@ POST: `/api/deadlines`
         name: string
         dueBy: dateTime
         type: enum
-        evaluatingDeadlineId: number; // If type == "Evaluation", indicates the deadline that this evaluation is linked to (e.g. Milestone 1 Evaluation for Milestone 1)
+        evaluatingDeadlineId: number; // If type == "Evaluation"
     }
 }
 ```
