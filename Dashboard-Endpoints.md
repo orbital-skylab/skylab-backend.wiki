@@ -45,8 +45,9 @@ GET: `/api/dashboard/student/:studentId/evaluations-feedbacks`
             deadline: {
                 id: number;
                 name: string;
-                type: 'Evaluation' | 'Feedback',
-                dueBy: string; // ISO 8601
+                type: 'Evaluation' | 'Feedback';
+                dueBy: string; // ISO 8601;
+                milestoneId: number; // Only applicable when deadline.type === 'Evaluation', points to Milestone
             },
             submissions: [
                 {
