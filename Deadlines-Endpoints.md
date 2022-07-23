@@ -11,7 +11,7 @@ POST: `/api/deadlines`
         name: string
         dueBy: dateTime
         type: enum
-        evaluatingDeadlineId: number; // If type == "Evaluation"
+        evaluatingDeadlineId?: number; // If type == "Evaluation"
     }
 }
 ```
