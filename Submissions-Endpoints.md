@@ -5,7 +5,7 @@ GET: `/api/submissions/:submissionId`
 ```
 {
     submission: {
-        submissionId: number;
+        id: number;
         deadline: Deadline;
         sections: Section[];
         isDraft: true;
@@ -35,7 +35,7 @@ POST: `/api/submissions/`
 **Response Body:**
 ```
 {
-    submissionId: number;
+    id: number;
     deadlineId: number;
     isDraft: true;
     answers: Answer[];
@@ -60,7 +60,7 @@ PUT: `/api/submissions/:submissionId`
 **Response Body:**
 ```
 {
-    submissionId: number;
+    id: number;
     deadlineId: number;
     isDraft: true;
     answers: Answer[];
