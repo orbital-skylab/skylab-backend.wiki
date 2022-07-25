@@ -51,7 +51,7 @@ GET: `/api/dashboard/student/:studentId/evaluations-feedbacks`
             },
             submissions: [
                 {
-                    submissionId: number,
+                    id?: number,
                     fromProject?: { // Only applicable when deadline.type === 'Evaluation'
                         id: number;
                         name: string;
