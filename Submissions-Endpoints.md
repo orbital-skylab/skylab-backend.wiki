@@ -25,7 +25,6 @@ POST: `/api/submissions/`
 ```
 {
     deadlineId: number;
-    answers: Answer[];
     fromProjectId?: number;
     fromUserId?: number;
     toProjectId?: number;
