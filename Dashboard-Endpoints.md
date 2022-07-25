@@ -19,7 +19,7 @@ GET: `/api/dashboard/student/:studentId/deadlines`
                 id: number;
                 name: string;
             },
-            toProjectSubmission: Submission, // Exists when project has made a submission for the specified deadline
+            toProjectSubmission?: Submission, // Exists when project has made a submission for the specified deadline
             toUser?: {// Only applicable for type 'Feedback'
                 id: number;
                 name: string;
