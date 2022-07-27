@@ -47,8 +47,11 @@ GET: `/api/users/lean`
 | -------- | -------- | -------- |
 | cohortYear     | Cohort year of the projects (Returns users from all cohorts if unspecified)      | true     |
 | role     |  Users that are a specific role for the current specified cohort year (Returns users with any role if unspecified)   | true     |
+| excludeRole | Users of that role to exclude from the list | true |
 
-(Either provided BOTH query params or neither)
+Either provide:
+1. cohortYear and role
+2. cohortYear and excludeRole
 
 **Response Body:**
 ```
