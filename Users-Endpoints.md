@@ -93,6 +93,20 @@ PUT: `/api/users/:userId`
 }
 ```
 
+### Adding multiple roles to existing accounts
+PUT: `/api/users/:role`
+
+Request Parameter:
+role: "Student" | "Adviser" | "Mentor" | "Administrator" (not optional)
+
+**Request Body:**
+```
+{
+    cohortYear: number,
+    userIds: number[],
+}
+```
+
 
 ### Delete a user 
 DELETE: `/api/users/:userId`
