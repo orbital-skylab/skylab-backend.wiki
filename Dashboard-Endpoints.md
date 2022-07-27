@@ -134,3 +134,44 @@ GET: `/api/dashboard/adviser/:adviserId/submissions`
     ]
 }
 ```
+
+# Administrator Dashboard Endpoints
+
+### Fetch all team submissions based on deadline
+GET: `/api/dashboard/administrator/team-submissions`
+
+Query Params:
+- deadlineId: number;
+- search?: string;
+- submissionStatus?: SUBMISSION_STATUS; => If not provided, return regardless of status
+- page?: number; => If both page and limit not provided, return all
+- limit?: number;
+
+enum SUBMISSION_STATUS {
+    UNSUBMITTED = "Unsubmitted" (submission does not exist || isDraft === true)
+    SUBMITTED = "Submitted"
+    SUBMITTED_LATE = "Submitted_Late"
+}
+
+Response Data
+```
+{
+    submissions: [
+        {
+            id?: number, // id exists if submission exists
+            fromProject: {
+                id: number,
+                name: string,
+                levelOfAchievement: string,
+                students: Student[],
+                adviser: Adviser,
+                mentor: Mentor,
+            },
+            updatedAt: string; // ISO 8601
+        }    
+    ],
+    unsubmitted: number,
+    submittedOnTime: number,
+    submittedLate: number
+}
+```    
