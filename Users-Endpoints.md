@@ -48,6 +48,8 @@ GET: `/api/users/lean`
 | cohortYear     | Cohort year of the projects (Returns users from all cohorts if unspecified)      | true     |
 | role     |  Users that are a specific role for the current specified cohort year (Returns users with any role if unspecified)   | true     |
 
+(Either provided BOTH query params or neither)
+
 **Response Body:**
 ```
 {
