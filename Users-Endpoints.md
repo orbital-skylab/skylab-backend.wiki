@@ -97,7 +97,7 @@ PUT: `/api/users/:userId`
 PUT: `/api/users/:role`
 
 Request Parameter:
-role: "Student" | "Adviser" | "Mentor" | "Administrator" (not optional)
+role: "Students" | "Advisers" | "Mentors" | "Administrators" (not optional)
 
 **Request Body:**
 ```
