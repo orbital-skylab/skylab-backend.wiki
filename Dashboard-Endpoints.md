@@ -135,6 +135,37 @@ GET: `/api/dashboard/adviser/:adviserId/submissions`
 }
 ```
 
+# Mentor Dashboard
+
+### Get mentee milestone submissions via an mentor ID
+GET: `/api/dashboard/mentor/:mentorId/submissions`
+
+**Response Body:**
+```
+{
+    deadlines: [
+        {
+            deadline: {
+                id: number;
+                name: string;
+                type: "Milestone",
+                dueBy: string; // ISO 8601
+            },
+            submissions: [
+                {
+                    id?: number, // id exists if submission exists
+                    fromProject: {
+                        id: number;
+                        name: string;
+                    },
+                    updatedAt: string; // ISO 8601
+                }    
+            ]
+        }
+    ]
+}
+```
+
 # Administrator Dashboard Endpoints
 
 ### Fetch all team submissions based on deadline
