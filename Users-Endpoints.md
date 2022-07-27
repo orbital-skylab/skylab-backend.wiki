@@ -40,6 +40,38 @@ GET: `/api/users`
 }
 ```
 
+### Get all lean users (name and user ID)
+GET: `/api/users/lean`
+
+| Query Params | Description | Optional |
+| -------- | -------- | -------- |
+| cohortYear     | Cohort year of the projects (Returns users from all cohorts if unspecified)      | true     |
+| role     |  Users that are a specific role for the current specified cohort year (Returns users with any role if unspecified)   | true     |
+
+**Response Body:**
+```
+{
+    users: [
+        {
+            id: number;
+            name: string;
+            student: {
+                ...
+            },
+            adviser: {
+                ..
+            },
+            mentor: {
+                ...
+            },
+            administrator: {
+                ...
+            }
+        }
+    ]
+}
+```
+
 
 ### Update a user 
 PUT: `/api/users/:userId`
