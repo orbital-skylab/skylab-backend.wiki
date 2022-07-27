@@ -114,7 +114,7 @@ GET: `/api/dashboard/adviser/:adviserId/submissions`
             },
             submissions: [
                 {
-                    id: number,
+                    id?: number, // id exists if submission exists
                     fromProject: {
                         id: number;
                         name: string;
