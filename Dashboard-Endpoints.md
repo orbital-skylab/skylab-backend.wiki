@@ -193,7 +193,7 @@ Response Data
             fromProject: {
                 id: number,
                 name: string,
-                levelOfAchievement: string,
+                achievement: string,
                 students: Student[],
                 adviser: Adviser,
                 mentor: Mentor,
