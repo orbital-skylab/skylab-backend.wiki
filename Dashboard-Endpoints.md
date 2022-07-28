@@ -172,11 +172,13 @@ GET: `/api/dashboard/mentor/:mentorId/submissions`
 GET: `/api/dashboard/administrator/team-submissions`
 
 Query Params:
+- cohortYear: number;
 - deadlineId: number;
 - search?: string;
 - submissionStatus?: SUBMISSION_STATUS; => If not provided, return regardless of status
 - page?: number; => If both page and limit not provided, return all
 - limit?: number;
+
 
 enum SUBMISSION_STATUS {
     UNSUBMITTED = "Unsubmitted" (submission does not exist || isDraft === true)
