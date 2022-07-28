@@ -70,3 +70,21 @@ PUT: `/api/submissions/:submissionId`
     toUserId?: number;
 }
 ```
+
+### Get Submissions' Anonymous Questions via User ID
+
+GET: `/api/submissions/users/:userId/anonymous-questions`
+
+- Get all submissions to a user (specified via the user ID), containing ONLY anonymous questions and their respective answers with any identifying information removed
+
+```
+{
+    deadlines: {
+        deadline: Deadline;
+        submissions: {
+            sections: Section[]; // Only anonymous questions 
+            answers: Answer[]; // Only answers to anonymous questions
+        }[]
+    }[]
+}
+```
