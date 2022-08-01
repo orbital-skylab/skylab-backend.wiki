@@ -2,7 +2,6 @@
 
 ### Introduction
 - [Home](https://github.com/orbital-skylab/skylab-backend/wiki)
-- [Project Setup (Fullstack)](https://github.com/orbital-skylab/skylab-frontend/wiki/Project-Setup-(Fullstack))
 
 ### Project Organization
 - [Folder Structure](https://github.com/orbital-skylab/skylab-backend/wiki/Folder-Structure)
