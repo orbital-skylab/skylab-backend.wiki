@@ -1,5 +1,6 @@
 ### Get a submission via submission ID
 GET: `/api/submissions/:submissionId`
+- Authorization Required: `authorizeSignedIn`
 
 **Response Body:**
 ```
@@ -20,6 +21,7 @@ GET: `/api/submissions/:submissionId`
 
 ### Create a new submission
 POST: `/api/submissions/`
+- Authorization Required: `authorizeSignedIn`
 
 **Request Body:**
 ```
@@ -48,6 +50,7 @@ POST: `/api/submissions/`
 
 ### Update a submission
 PUT: `/api/submissions/:submissionId`
+- Authorization Required: `authorizeSubmitter`
 
 **Request Body:**
 ```
@@ -72,9 +75,8 @@ PUT: `/api/submissions/:submissionId`
 ```
 
 ### Get Submissions' Anonymous Questions via User ID
-
 GET: `/api/submissions/users/:userId/anonymous-questions`
-
+- Authorization Required: `authorizeSelf`
 - Get all submissions to a user (specified via the user ID), containing ONLY anonymous questions and their respective answers with any identifying information removed
 
 ```
