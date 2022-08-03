@@ -1,5 +1,7 @@
 ### Get all mentors
 GET: `/api/mentors`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Query Params | Description | Optional |
 | -------- | -------- | --------|
@@ -31,6 +33,8 @@ GET: `/api/mentors`
 
 ### Get a single mentor
 GET: `/api/mentors/:mentorId`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Request Params | Description |
 | -------- | -------- | 
@@ -58,6 +62,7 @@ GET: `/api/mentors/:mentorId`
 
 ### Creating a new account with Mentor role
 POST: `/api/mentors`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
