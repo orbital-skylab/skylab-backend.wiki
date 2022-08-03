@@ -6,6 +6,7 @@ GET: `/api/cohorts/latest`
 
 ### Create a new cohort
 POST: `/api/cohorts`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -20,6 +21,7 @@ POST: `/api/cohorts`
 
 ### Edit an existing cohort
 PUT: `/api/cohorts/:cohortYear`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -33,3 +35,4 @@ PUT: `/api/cohorts/:cohortYear`
 
 ### Delete an existing cohort
 DELETE: `api/cohorts/:cohortYear`
+- Authorization Required: `authorizeAdmin`
