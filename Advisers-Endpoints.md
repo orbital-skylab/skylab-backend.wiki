@@ -135,6 +135,7 @@ PUT: `/api/advisers/:adviserId`
     adviser: {
         matricNo?: string
         nusnetId?: string,    
+        projectsIds?: number[],
     }
 }
 ```
