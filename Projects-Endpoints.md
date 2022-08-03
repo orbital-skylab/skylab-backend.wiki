@@ -2,6 +2,7 @@
 
 ### Creating a project
 POST: `/api/projects`
+- Authorization Required: `authorizeAdmin`
 
 **Sample Request Body:**
 ```
@@ -19,6 +20,7 @@ POST: `/api/projects`
 
 ### Get a single project via student ID
 GET: `/api/projects/student/:studentId`
+- Currently unused
 
 **Sample Response Body:**
 ```
@@ -109,6 +111,7 @@ GET: `/api/projects/lean`
 
 ### Editing a project
 PUT: `/api/projects/:projectId`
+- Authorization Required: `authorizeAdmin` OR `authorizeAdviserOfProject`
 
 **Request Body:**
 ```
