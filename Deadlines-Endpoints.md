@@ -1,6 +1,7 @@
 
 ### Creating a deadline
 POST: `/api/deadlines`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -18,7 +19,7 @@ POST: `/api/deadlines`
 
 ### Reading deadlines
 GET: `/api/deadlines`
-
+- Authorization Required: `authorizeAdmin`
 
 | Query Param | Description | Optional |
 | -------- | -------- | -------- |
@@ -41,8 +42,12 @@ GET: `/api/deadlines`
     ]
 ]
 ```
+
+
 ### Reading a single deadline
 GET: `/api/deadlines/:deadlineId`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 **Sample Response:**
 
@@ -59,6 +64,7 @@ GET: `/api/deadlines/:deadlineId`
 
 ### Updating a deadline
 PUT: `/api/deadlines/:deadlineId`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -73,10 +79,11 @@ PUT: `/api/deadlines/:deadlineId`
 
 ### Deleting a deadline
 DELETE: `/api/deadlines/:deadlineId`
+- Authorization Required: `authorizeAdmin`
 
 ### Reading all questions attached to a deadline
-
 GET: `/api/deadlines/:deadlineId/questions`
+- Authorization Required: `authorizeAdmin`
 
 **Sample Response:**
 ```
@@ -117,6 +124,7 @@ GET: `/api/deadlines/:deadlineId/questions`
 ### Replace all questions attached to a deadline
 
 PUT: `/api/deadlines/:deadlineId/questions`
+- Authorization Required: `authorizeAdmin`
 
 **Sample Request Body:**
 - *(sections order is implied by index)*
