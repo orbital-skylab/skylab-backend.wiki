@@ -77,8 +77,22 @@ POST: `/api/mentors`
 }
 ```
 
+### Editing a Mentor role
+POST: `/api/mentors/:mentorId`
+- Authorization Required: `authorizeAdmin`
+
+**Request Body:**
+```
+{
+    mentor: {
+        projectsIds?: number[],
+    }
+}
+```
+
 ### Creating multiple accounts with Mentor role
 POST: `/api/mentors/batch`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 
@@ -102,6 +116,7 @@ POST: `/api/mentors/batch`
 
 ### Add a Mentor role to an existing account
 POST: `/api/users/:userId/mentor`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
