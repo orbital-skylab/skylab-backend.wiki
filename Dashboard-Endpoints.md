@@ -3,6 +3,7 @@
 
 ### Get deadlines via a student ID
 GET: `/api/dashboard/student/:studentId/deadlines`
+- Authorization Required: `authorizeSignedIn`
 
 **Response Body:**
 ```
@@ -36,6 +37,7 @@ GET: `/api/dashboard/student/:studentId/deadlines`
 
 ### Get peer evaluations/feedback submissions via a student ID
 GET: `/api/dashboard/student/:studentId/evaluations-feedbacks`
+- Authorization Required: `authorizeSignedIn`
 
 **Response Body:**
 ```
@@ -72,6 +74,7 @@ GET: `/api/dashboard/student/:studentId/evaluations-feedbacks`
 
 ### Get deadlines via an adviser ID
 GET: `/api/dashboard/adviser/:adviserId/deadlines`
+- Authorization Required: `authorizeSignedIn`
 
 **Response Body:**
 ```
@@ -100,6 +103,7 @@ GET: `/api/dashboard/adviser/:adviserId/deadlines`
 
 ### Get advisee submissions via an adviser ID
 GET: `/api/dashboard/adviser/:adviserId/submissions`
+- Authorization Required: `authorizeSignedIn`
 
 **Response Body:**
 ```
@@ -139,6 +143,7 @@ GET: `/api/dashboard/adviser/:adviserId/submissions`
 
 ### Get mentee milestone submissions via an mentor ID
 GET: `/api/dashboard/mentor/:mentorId/submissions`
+- Authorization Required: `authorizeSignedIn`
 
 **Response Body:**
 ```
@@ -170,6 +175,7 @@ GET: `/api/dashboard/mentor/:mentorId/submissions`
 
 ### Fetch all team submissions based on deadline
 GET: `/api/dashboard/administrator/team-submissions`
+- Authorization Required: `authorizeAdmin`
 
 Query Params:
 - cohortYear: number;
