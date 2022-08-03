@@ -1,5 +1,7 @@
 ### Get all Administrators
 GET: `/api/administrators`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Query Params | Description | Optional |
 | -------- | -------- | --------|
@@ -28,6 +30,9 @@ GET: `/api/administrators`
 ```
 
 ### Get a single Administrator
+GET: `/api/administrators/:administratorId`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Request Params | Description |
 | -------- | -------- | 
@@ -53,7 +58,8 @@ GET: `/api/administrators`
 ```
 
 ### Create a new account with Administrator role
-POST: `/api/administrator`
+POST: `/api/administrators`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -67,8 +73,25 @@ POST: `/api/administrator`
     }
 }
 ```
+
+### Edit an Administrator role
+POST: `/api/administrators/:administratorId`
+- Authorization Required: `authorizeAdmin`
+
+**Request Body:**
+```
+{
+    administrator: {
+        startDate: string;
+        endDate: string;
+    }
+}
+```
+
 ### Creating multiple accounts with Administrator role
-POST: `/api/administrator/batch`
+POST: `/api/administrators/batch`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 **Request Body:**
 
@@ -93,6 +116,7 @@ POST: `/api/administrator/batch`
 
 ### Add an Administrator role to an existing account
 POST: `/api/users/:userId/administrator`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
