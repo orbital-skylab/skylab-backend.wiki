@@ -1,6 +1,6 @@
 ### Get all users
 GET: `/api/users`
-- Admin only
+- Authorization Required: `authorizeAdmin`
 
 | Query Params | Description | Optional |
 | -------- | -------- | -------- |
@@ -42,6 +42,7 @@ GET: `/api/users`
 
 ### Get all lean users (name and user ID)
 GET: `/api/users/lean`
+- Authorization Required: `authorizeAdmin`
 
 | Query Params | Description | Optional |
 | -------- | -------- | -------- |
@@ -80,6 +81,7 @@ Either provide:
 
 ### Update a user 
 PUT: `/api/users/:userId`
+- Authorization Required: `authorizeAdmin` OR `authorizeSelf`
 
 **Request Body:**
 ```
@@ -98,6 +100,7 @@ PUT: `/api/users/:userId`
 
 ### Adding multiple roles to existing accounts
 PUT: `/api/users/:role`
+- Authorization Required: `authorizeAdmin`
 
 Request Parameter:
 role: "Students" | "Advisers" | "Mentors" | "Administrators" (not optional)
@@ -113,3 +116,4 @@ role: "Students" | "Advisers" | "Mentors" | "Administrators" (not optional)
 
 ### Delete a user 
 DELETE: `/api/users/:userId`
+- Authorization Required: `authorizeAdmin`
