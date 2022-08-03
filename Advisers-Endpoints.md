@@ -1,5 +1,7 @@
 ### Get all advisers
 GET: `/api/advisers`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Query Params | Description | Optional |
 | -------- | -------- | --------|
@@ -31,6 +33,8 @@ GET: `/api/advisers`
 
 ### Get a single adviser
 GET: `/api/advisers/:adviserId`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Request Params | Description |
 | -------- | -------- | 
@@ -57,6 +61,7 @@ GET: `/api/advisers/:adviserId`
 
 ### Create a new account with Adviser role
 POST: `/api/advisers`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -75,6 +80,7 @@ POST: `/api/advisers`
 
 ### Creating multiple accounts with Adviser role
 POST: `/api/advisers/batch`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 
@@ -100,6 +106,7 @@ POST: `/api/advisers/batch`
 
 ### Add an Adviser role to an existing account
 POST: `/api/users/:userId/adviser`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -113,8 +120,29 @@ POST: `/api/users/:userId/adviser`
 }
 ```
 
+
+### Edit an Adivser
+PUT: `/api/advisers/:adviserId`
+- Authorization Required: `authorizeAdmin`
+
+| Request Params | Description |
+| -------- | -------- | 
+|adviserId|ID of Adviser in the Adviser table|
+
+**Request Body:**
+```
+{
+    adviser: {
+        matricNo?: string
+        nusnetId?: string,    
+    }
+}
+```
+
 ### Batch add advisers to existing users
 POST: `/api/users/attach-adviser/batch`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 **Request Body:**
 ```
