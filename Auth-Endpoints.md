@@ -2,7 +2,7 @@
 
 ### Check if authenticated
 GET: `/api/auth/info`
-
+- Authorization Required: `authorizeSignIn`
 - Gets roles based on the latest cohort year
 
 **Sample Response Body:**
@@ -65,7 +65,7 @@ POST `/api/auth/sign-in`
 
 ### Account Sign Out
 GET `/api/auth/sign-out`
-
+- Authorization Required: `authorizeSignIn`
 - Signs user out and clears cookies
 
 
