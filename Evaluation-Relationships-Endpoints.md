@@ -1,6 +1,7 @@
 ### Create an Evaluation Relation
 
 POST: `/api/relations`
+- Authorization Required: `authorizeAdmin` OR `authorizeAdviserOfProject (of both fromProjectId and toProjectId)`
 
 Request Body:
 
@@ -30,6 +31,8 @@ Response Body:
 ### Create Many Evaluation Relations (via Group)
 
 POST: `/api/relations/group`
+- Authorization Required: `authorizeAdmin` OR `authorizeAdviserOfProject (of all projectIds)`
+
 
 Request Body:
 ```
@@ -40,8 +43,8 @@ Request Body:
 
 
 ### Get Evaluation Relations (with Filter)
-
 GET: `/api/relations`
+- Authorization Required: `authorizeSignedIn`
 
 | Query Param | description | Optional |
 | -------- | -------- | -------- |
@@ -75,6 +78,7 @@ Response:
 ```
 
 ### Get Evaluation Relations under an Adviser
+- Authorization Required: `authorizeSignedIn`
 
 GET: `/api/relations/adviser/:adviserId`
 | Query Param | description | Optional |
@@ -100,6 +104,7 @@ Response Body:
 ### Delete Evaluation Relation by Relation ID
 
 DELETE: `/api/relations/:relationId`
+- Authorization Required: `authorizeAdmin` OR `authorizeAdviserOfRelation`
 
 Response Body:
 ```
@@ -115,6 +120,8 @@ Response Body:
 ### Delete Evaluation Relations under an Adviser
 
 DELETE: `api/relations/adviser/:adviserId`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 Response Body:
 ```
@@ -128,6 +135,7 @@ Response Body:
 ### Delete Evaluation Relations of a Project
 
 DELETE: `api/relations/project/:projectId`
+- Authorization Required: `authorizeAdmin` OR `authorizeAdviserOfProject`
 
 Response Body:
 ```
