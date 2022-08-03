@@ -1,5 +1,7 @@
 ### Get all students
 GET: `/api/students`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Query Params | Description | Optional |
 | -------- | -------- | --------|
@@ -32,6 +34,8 @@ GET: `/api/students`
 
 ### Get a single student
 GET `/api/students/:studentId`
+- Authorization Required: `authorizeAdmin`
+- Currently unused
 
 | Request Params | Description |
 | -------- | -------- | 
@@ -60,6 +64,7 @@ GET `/api/students/:studentId`
 
 ### Edit a Student
 PUT: `/api/students/:studentId`
+- Authorization Required: `authorizeAdmin`
 
 | Request Params | Description |
 | -------- | -------- | 
@@ -77,7 +82,7 @@ PUT: `/api/students/:studentId`
 
 ### Creating a new User with the Student Role
 POST: `/api/students`
-- Only admins can call this route
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -97,6 +102,7 @@ POST: `/api/students`
 
 ### Creating Multiple Users with the Student Role
 POST: `/api/students/batch`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
@@ -139,6 +145,7 @@ POST: `/api/students/batch`
 
 ### Add a Student role to an existing account
 POST: `/api/users/:userId/student`
+- Authorization Required: `authorizeAdmin`
 
 **Request Body:**
 ```
