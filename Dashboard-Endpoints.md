@@ -15,20 +15,24 @@ GET: `/api/dashboard/student/:studentId/deadlines`
                 id: number;
                 type: DEADLINE_TYPES;
                 dueBy: string; // ISO 8601
+                ...
             },
             toProject?: { // Only applicable for type 'Evaluation' and 'Feedback'
                 id: number;
                 name: string;
+                ...
             },
             toProjectSubmission?: Submission, // Exists when project has made a submission for the specified deadline
             toUser?: {// Only applicable for type 'Feedback'
                 id: number;
                 name: string;
+                ...
             },
             submission?: { // Only exists if a draft OR a submission has been created
                 id: number;
                 updatedAt: string; // ISO 8601
                 isDraft: boolean;
+                ...
             }       
         }
     ]
@@ -49,7 +53,8 @@ GET: `/api/dashboard/student/:studentId/evaluations-feedbacks`
                 name: string;
                 type: 'Evaluation' | 'Feedback';
                 dueBy: string; // ISO 8601;
-                milestoneId: number; // Only applicable when deadline.type === 'Evaluation', points to Milestone
+                evaluatingMilestoneId?: number;
+                ...
             },
             submissions: [
                 {
@@ -57,10 +62,12 @@ GET: `/api/dashboard/student/:studentId/evaluations-feedbacks`
                     fromProject?: { // Only applicable when deadline.type === 'Evaluation'
                         id: number;
                         name: string;
+                        ...
                     },
                     fromUser?: { // Only applicable when deadline.type === 'Evaluation' OR 'Feedback'
                         id: number;
                         name: string;
+                        ...
                     },
                     updatedAt: string; // ISO 8601
                 }    
@@ -86,15 +93,18 @@ GET: `/api/dashboard/adviser/:adviserId/deadlines`
                 id: number;
                 type: 'Evaluation' | 'Feedback';
                 dueBy: string; // ISO 8601
+                ...
             },
             toProject: {
                 id: number;
                 name: string;
                 submissionId?: number; // Exists when project has made a submission for the specified deadline
+                ...
             },
             submission?: { // Only exists if a draft OR a submission has been created
                 id: number;
                 updatedAt: string; // ISO 8601
+                ...
             }
         }
     ]
@@ -115,6 +125,7 @@ GET: `/api/dashboard/adviser/:adviserId/submissions`
                 name: string;
                 type: DEADLINE_TYPE,
                 dueBy: string; // ISO 8601
+                ...
             },
             submissions: [
                 {
@@ -122,14 +133,17 @@ GET: `/api/dashboard/adviser/:adviserId/submissions`
                     fromProject: {
                         id: number;
                         name: string;
+                        ...
                     },
                     toProject?: {  // Only applicable when deadline.type === 'Evaluation' OR 'Feedback'
                         id: number;
                         name: string;
+                        ...
                     },
                     toUser?: { // Only applicable when deadline.type === 'Feedback'
                         id: number;
                         name: string;
+                        ...
                     },
                     updatedAt: string; // ISO 8601
                 }    
@@ -155,6 +169,7 @@ GET: `/api/dashboard/mentor/:mentorId/submissions`
                 name: string;
                 type: "Milestone",
                 dueBy: string; // ISO 8601
+                ...
             },
             submissions: [
                 {
@@ -162,6 +177,7 @@ GET: `/api/dashboard/mentor/:mentorId/submissions`
                     fromProject: {
                         id: number;
                         name: string;
+                        ...
                     },
                     updatedAt: string; // ISO 8601
                 }    
@@ -211,11 +227,22 @@ Response Data
                     nusnetId: string,
                     matricNo: string,
                     profilePicUrl?: string,
-                    profilePicUrl?: string,
-                    profilePicUrl?: string,
-                    profilePicUrl?: string,
+                    githubUrl?: string,
+                    linkedinUrl?: string,
+                    personalSiteUrl?: string,
+                    selfIntro?: string,
                 }, 
-                mentor: Mentor,
+                mentor: {
+                    id: number,
+                    userId: number,
+                    name: string,
+                    email: string,
+                    profilePicUrl?: string,
+                    githubUrl?: string,
+                    linkedinUrl?: string,
+                    personalSiteUrl?: string,
+                    selfIntro?: string,
+                },
             },
             updatedAt: string; // ISO 8601
         }    
