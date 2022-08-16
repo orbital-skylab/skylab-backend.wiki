@@ -10,15 +10,17 @@ GET: `/api/auth/info`
 {
     user: {
         id: number;
-        name: string;
+        name?: string;
         email: string;
         profilePicUrl?: string;
         githubUrl?: string;
         linkedinUrl?: string;
         personalSiteUrl?: string;
         selfIntro?: string;
+        submitterId?: number;
         student?: {
-            id: number
+            id: number;
+            userId: number;
             cohortYear: number; 
             projectId: number;
             nusnetId: string;
@@ -26,6 +28,7 @@ GET: `/api/auth/info`
         },
         adviser?: {
             id: number
+            userId: number;
             cohortYear: number;
             projectIds: number[];
             nusnetId: string;
@@ -33,18 +36,16 @@ GET: `/api/auth/info`
         };
         mentor?: {
             id: number,
+            userId: number;
             cohortYear: number, 
             projectIds: number[], 
         },
         administrator?: {
             id: number,
+            userId: number;
             startDate: string,
             endDate: string,
         };
-        facilitator?: {
-            id: number,
-            cohortYear: number
-        },
     }
 }
 ```
