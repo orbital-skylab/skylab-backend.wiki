@@ -214,6 +214,7 @@ Response Data
     submissions: [
         {
             id?: number, // id exists if submission exists
+            updatedAt?: Date // exists if submission exists
             fromProject: {
                 id: number,
                 name: string,
