@@ -8,13 +8,19 @@ GET: `/api/submissions/:submissionId`
     submission: {
         id: number;
         deadline: Deadline;
+        deadlineId: number;
         sections: Section[];
         isDraft: true;
         answers: Answer[];
         fromProject?: Project;
+        fromProjectId?: number;
         fromUser?: User;
+        fromUserId?: number;
         toProject?: Project;
+        toProjectId?: number;
         toUser?: User;
+        toUserId?: number;
+        updatedAt: DateTime;
     }
 }
 ```
@@ -31,6 +37,7 @@ POST: `/api/submissions/`
     fromUserId?: number;
     toProjectId?: number;
     toUserId?: number;
+    answers?: Answer[] (without submission id)
 }
 ```
 
