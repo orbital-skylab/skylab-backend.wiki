@@ -10,14 +10,13 @@ GET: `/api/auth/info`
 {
     user: {
         id: number;
-        name?: string;
+        name: string;
         email: string;
         profilePicUrl?: string;
         githubUrl?: string;
         linkedinUrl?: string;
         personalSiteUrl?: string;
         selfIntro?: string;
-        submitterId?: number;
         student?: {
             id: number;
             userId: number;
