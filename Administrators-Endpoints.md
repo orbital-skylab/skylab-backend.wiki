@@ -66,6 +66,7 @@ POST: `/api/administrators`
 {
     user: {
         email: string,
+        name: string,
     },
     administrator: {
         startDate: string;
