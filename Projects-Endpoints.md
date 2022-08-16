@@ -9,6 +9,7 @@ POST: `/api/projects`
 {
     "project": {
         name: "Test Project",
+        teamName: "Test Name",
         achievement: "Vostok",
         cohortYear: 2022,
         students?: [23, 24],
@@ -44,13 +45,16 @@ GET: `/api/projects/adviser/:adviserId`
   projects: [
     id: number;
     name: string;
+    teamName: string;
+    adviserId?: number;
+    mentorId?: number; 
     proposalPdf: string;
     students: Student[];
-    adviser: Adviser;
+    adviser?: Adviser;
     mentor?: Mentor;
     achievement: LEVEL_OF_ACHIEVEMENT;
     cohortYear: number;
-    groupId: number;
+    hasDropped: boolean
   ]
 }
 ```
@@ -59,21 +63,7 @@ GET: `/api/projects/adviser/:adviserId`
 GET: `/api/projects/mentor/:mentorId`
 
 **Response Body:**
-```
-{
-  projects: [
-    id: number;
-    name: string;
-    proposalPdf: string;
-    students: Student[];
-    adviser: Adviser;
-    mentor?: Mentor;
-    achievement: LEVEL_OF_ACHIEVEMENT;
-    cohortYear: number;
-    groupId: number;
-  ]
-}
-```
+- *Refer to response body of `/api/advisers/:adviserId/projects`*
 
 ### Get all projects
 GET: `/api/projects`
@@ -117,11 +107,16 @@ PUT: `/api/projects/:projectId`
 ```
 {
     name?: string,
+    teamName?: string,
     achievement?: LEVEL_OF_ACHIEVEMENT,
     proposalPdf?: string,
     students?: number[], // studentId
     adviser? number, // adviserId
     mentor?: number, // mentorId
+    hasDropped?: boolean,
+    proposalPdf?: string,
+    posterUrl?: string, 
+    videoUrl?: string
 }
 ```
 
@@ -130,11 +125,14 @@ PUT: `/api/projects/:projectId`
 {
     id: number,
     name: string,
+    teamName: string,
     proposalPdf: string,
+    posterUrl?: string,
+    videoUrl?: string
     achievement: string,
     cohortYear: number,
     students?: Student[], (flattened)
-    adviser? Adviser,
-    mentor?: Mentor,
+    adviserId? number,
+    mentorId?: number,
 }
 ```
