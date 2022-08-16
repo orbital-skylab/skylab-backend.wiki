@@ -37,7 +37,11 @@ GET: `/api/deadlines`
             name: "Milestone 1",
             desc: "This is the first Milestone",
             dueBy: "2022-06-18T02:42:34.564Z",
-            type: "Milestone"
+            createdOn: "2022-06-08T02:42:34.564Z",
+            updatedAt: ""2022-06-09T02:42:34.564Z""
+            type: "Milestone",
+            evaluatingMilestoneId: null (if type == "Evaluation", this would be a number)
+            evaluating: null (if type == "Evaluation", this would be a Deadline object, refer to the request body of deadline creation for an example)
         }
     ]
 ]
@@ -73,6 +77,7 @@ PUT: `/api/deadlines/:deadlineId`
         name?: string
         dueBy?: dateTime
         type?: enum
+        evaluatingMilestoneId?: number
     }
 }
 ```
@@ -94,32 +99,29 @@ GET: `/api/deadlines/:deadlineId/questions`
         name: "Milestone 1",
         desc: "This is the first Milestone"
         dueBy: "2022-06-18T02:42:34.564Z",
-        type: "Milestone"
+        createdOn: "2022-06-08T02:42:34.564Z",
+        updatedAt: "2022-06-09T02:42:34.564Z",
+        type: "Milestone",
+        evaluatingMilestoneId: null,
+        evaluating: null
     },
-    questions: [
-        {
-            id: 1,
-            deadlineId: 1,
-            questionNumber: 1,
-            question: "How well did this team do?",
-            desc: "Rate the team based on the quality of their README, Poster, Video, Log and Technical proof of Concept.",
-            type: "ShortAnswer"
-        },
-        {
-            id: 2,
-            deadlineId: 1,
-            questionNumber: 2,
-            question: "What would you rate this team?",
-            desc: "Please rate this team on which level of achievement the quality of their work falls under.",
-            type: "MultipleChoice",
-            options: [
-                "1 / 5 - Definitely good enough for Vostok",
-                "2 / 5 - Definitely good enough for enough for Gemini",
-            ]
-        }
-    ],
-}
-
+    sections: [{
+        id: 1,
+        name: "Deliverables",
+        desc: "Milestone 1 Deliverables",
+        sectionNumber: 1,
+        deadlineId: 10,
+        questions: [{
+                       id: 3,
+                       questionNumber: 1,
+                       question: "Poster Link",
+                       desc: "",
+                       type: "Url",
+                       isAnonymous: false,
+                       sectionId: 1,
+                       options:[]
+                   }]
+              }]
 ```
 ### Replace all questions attached to a deadline
 
