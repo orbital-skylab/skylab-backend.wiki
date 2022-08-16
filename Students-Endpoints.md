@@ -90,7 +90,6 @@ POST: `/api/students`
     user: {
         email: string,
         name: string,
-        password?: string,
     },
     student: {
         matricNo: string,
