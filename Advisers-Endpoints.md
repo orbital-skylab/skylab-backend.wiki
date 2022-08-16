@@ -68,6 +68,7 @@ POST: `/api/advisers`
 {
     user: {
         email: string,
+        name: string,
     },
     adviser: {
         nusnetId: string,
