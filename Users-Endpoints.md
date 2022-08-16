@@ -59,7 +59,6 @@ Either provide:
 {
     users: [
         {
-            id: number;
             name: string;
             student: {
                 ...
@@ -98,7 +97,7 @@ PUT: `/api/users/:userId`
 }
 ```
 
-### Adding multiple roles to existing accounts
+### Adding a role to multiple accounts
 PUT: `/api/users/:role`
 - Authorization Required: `authorizeAdmin`
 
