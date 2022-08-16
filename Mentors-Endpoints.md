@@ -69,6 +69,7 @@ POST: `/api/mentors`
 {
     user: {
         email: string,
+        name: string,
     },
     mentor: {
         cohortYear: number,
