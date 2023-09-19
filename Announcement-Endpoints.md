@@ -44,6 +44,7 @@ GET: `/api/announcements/:announcementId`
 - Authorization Required: `authorizeRoleForAnnouncement`
 
 **Response Body:**
+```
 {
     announcement: {
         id: number,
@@ -113,6 +114,7 @@ POST: `/api/announcements/:announcementId/comments`
 Authorization Required: `authorizeRoleForAnnouncement`
 
 **Request Body:**
+```
 {
     comment: {
         content: string,
@@ -120,6 +122,7 @@ Authorization Required: `authorizeRoleForAnnouncement`
 	parentCommentId?: number
     }
 }
+```
 
 ### Edit an existing comment
 PUT: `/api/announcements/:announcementId/comments/:commentId`
@@ -127,30 +130,36 @@ PUT: `/api/announcements/:announcementId/comments/:commentId`
 Authorization Required: `authorizeAuthorOfComment`
 
 **Request Body:**
+```
 {
-	announcement: {
-		content: string
-	}
+    announcement: {
+        content: string
+    }
 }
+```
 
-Delete an existing comment
-Endpoint: DELETE /api/announcements/:announcementId/comments/:commentId
-Authorization Required: 
-authorizeAuthorOfComment
-1.4.3 AnnouncementReadLog Endpoints
-Create a new log
-Endpoint: POST /api/announcements/:announcementId/read
-Authorization Required: 
-authorizeRoleForAnnouncement
-Get read percentage for an announcement
-Endpoint: GET /api/announcements/:announcementId/read-percentage
-Authorization Required: 
-authorizeAdmin
-Response body
-		{
-readPercentage: {
-				percentage: number,
-				totalReadCount: number,
-				totalUserCount: number
-			}
-		}
+### Delete an existing comment
+DELETE: `/api/announcements/:announcementId/comments/:commentId`
+
+Authorization Required: `authorizeAuthorOfComment`
+
+### Create a new log
+POST: `/api/announcements/:announcementId/read`
+
+Authorization Required: `authorizeRoleForAnnouncement`
+
+###Get read percentage for an announcement
+GET: `/api/announcements/:announcementId/read-percentage`
+
+Authorization Required: `authorizeAdmin`
+
+**Response Body:**
+```
+{
+    readPercentage: {
+        percentage: number,
+        totalReadCount: number,
+        totalUserCount: number
+    }
+}
+```
