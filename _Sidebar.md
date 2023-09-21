@@ -23,3 +23,4 @@
 - [Dashboard Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Dashboard-Endpoints) `/api/dashboard`
 - [Evaluation Relationships Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Evaluation-Relationships-Endpoints) `/api/relations`
 - [Submissions Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Submissions-Endpoints) `/api/submissions`
+- [Announcements Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Announcement-Endpoints) `/api/announcements`
