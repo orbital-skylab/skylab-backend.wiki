@@ -15,3 +15,9 @@ Due to the nature of Orbital, one `User` might have different roles depending on
 2. Generalizing forms to the generic `Deadline`-`Question`-`Option` relationship.
 
 One of the major improvements we were tasked to implement in Skylab v2 was the ability to create custom forms. To achieve this, we decided to merge the different forms required throughout the Orbital lifecycle (e.g. Milestone, Survey, Evaluation) into a generic `Deadline` entity. This not only allows administrators to create customized deadlines for each cohort, but they can also easily add or remove questions attached to each `Deadline` (similar to Google Forms)
+
+## Announcements database design
+
+The following is the database diagram based on the `Announcements` feature. There are 3 new tables introduced: `Announcement`, `AnnouncementComment`, and `AnnouncementReadLog`
+
+<img width="563" alt="image" src="https://github.com/orbital-skylab/skylab-backend/assets/63008910/b1a7f55b-8d06-4210-a5ed-e7cb643fcff1">
