@@ -1,9 +1,3 @@
-# Backend Testing Documentation
-
-This document outlines the testing methodology and approach used for the backend of the customizable voting system in Skylab v2.
-
-## Overview
-
 Backend testing ensures that the various components of the voting system, such as routes, helper functions, and models, perform as expected. The goal of backend tests is to validate that the voting system's core functionalities are reliable and secure before deployment.
 
 ## Testing Approach
