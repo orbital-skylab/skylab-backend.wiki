@@ -9,6 +9,7 @@
 ### Project Requirements
 - [System Architecture](https://github.com/orbital-skylab/skylab-backend/wiki/System-Architecture)
 - [Database Design](https://github.com/orbital-skylab/skylab-backend/wiki/Database-Design)
+- [Testing](https://github.com/orbital-skylab/skylab-backend/wiki/Testing)
 
 ### Endpoints
 - [Auth Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Auth-Endpoints) `/api/auth`
