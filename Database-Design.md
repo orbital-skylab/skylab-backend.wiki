@@ -26,4 +26,4 @@ The following is the database diagram based on the `Announcements` feature. Ther
 
 A `VoteEvent` has 3 related tables, `VoterManagement`, `VoteConfig`, and `ResultsFilter`
 
-![image](https://github.com/user-attachments/assets/d85594e3-7b73-4d80-b86d-9e0d576cd69f)
+<img width="850" alt="image" src="https://github.com/user-attachments/assets/b35f2e62-9be9-4d9f-8cee-1af1f2222289">
