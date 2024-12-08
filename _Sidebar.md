@@ -25,4 +25,4 @@
 - [Submissions Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Submissions-Endpoints) `/api/submissions`
 - [Announcements Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Announcement-Endpoints) `/api/announcements`
 - [Application Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Application-Endpoints) `/api/application`
-- [Vote Events Endpoints] (https://github.com/orbital-skylab/skylab-backend/wiki/Vote-Events-Endpoints) `/api/vote-events`
+- [Vote Events Endpoints](https://github.com/orbital-skylab/skylab-backend/wiki/Vote-Events-Endpoints) `/api/vote-events`
