@@ -21,3 +21,9 @@ One of the major improvements we were tasked to implement in Skylab v2 was the a
 The following is the database diagram based on the `Announcements` feature. There are 3 new tables introduced: `Announcement`, `AnnouncementComment`, and `AnnouncementReadLog`
 
 <img width="563" alt="image" src="https://github.com/orbital-skylab/skylab-backend/assets/63008910/b1a7f55b-8d06-4210-a5ed-e7cb643fcff1">
+
+## Vote events database design
+
+A `VoteEvent` has 3 related tables, `VoterManagement`, `VoteConfig`, and `ResultsFilter`
+
+![image](https://github.com/user-attachments/assets/d85594e3-7b73-4d80-b86d-9e0d576cd69f)
