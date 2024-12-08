@@ -81,9 +81,9 @@ Test cases for the backend are created with the following guidelines:
 First ensure that the database is properly seeded.
 
 To run the backend tests, use the following command:
-
+```
    npm run test
-
+```
 ## Test Environment
 
 Tests are run in an isolated environment to ensure consistency and avoid interfering with the production data. The following steps are taken to prepare the testing environment:
