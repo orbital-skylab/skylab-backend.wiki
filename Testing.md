@@ -82,7 +82,7 @@ First ensure that the database is properly seeded.
 
 To run the backend tests, use the following command:
 ```
-   npm run test
+npm run test
 ```
 ## Test Environment
 
