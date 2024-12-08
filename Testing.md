@@ -19,9 +19,7 @@ Route testing ensures that the API routes of the voting system respond correctly
 Model tests verify that the system's database models are functioning correctly. These tests are written to check:
 
 - Database interactions (CRUD operations)
-- Data validation (ensuring that the models validate input correctly)
-- Associations between models (e.g., candidates, users, votes)
-- Integrity constraints (e.g., ensuring foreign keys and unique fields are respected)
+- Error handling when database request fails
 
 ### 3. **Helper Function Testing**
 
