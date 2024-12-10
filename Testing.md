@@ -1,5 +1,7 @@
 Backend testing ensures that the various components of the voting system, such as routes, helper functions, and models, perform as expected. The goal of backend tests is to validate that the voting system's core functionalities are reliable and secure before deployment.
 
+Tests can be found in the `__tests__` folder, with a structure that mirrors the `src` folder.
+
 ## Testing Approach
 
 The backend testing is divided into the following categories:
