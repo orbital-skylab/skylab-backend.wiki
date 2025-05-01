@@ -201,14 +201,20 @@ Query Params:
 - page?: number; => If both page and limit not provided, return all
 - limit?: number;
 
-
+```
 enum SUBMISSION_STATUS {
     UNSUBMITTED = "Unsubmitted" (submission does not exist || isDraft === true)
     SUBMITTED = "Submitted"
     SUBMITTED_LATE = "Submitted_Late"
 }
+```
 
-Response Data
+**Response Data:**
+
+The response body varies depending on the presence of `deadlineId`:
+
+If `deadlineId` is provided:
+
 ```
 {
     submissions: [
@@ -253,3 +259,39 @@ Response Data
     submittedLate: number
 }
 ```    
+
+If `deadlineId` is not provided:
+
+```
+{
+  submissions: [
+    {
+      deadlineId: number;
+      deadlineTitle: string;
+      deadlineDueAt: string; // ISO 8601
+      submissionStatus: SUBMISSION_STATUS;
+      id?: number;
+      updatedAt?: string; // ISO 8601
+      fromProject: { ... } // same as above
+    }
+  ]
+}
+```
+
+### Send Submission Reminders
+POST: `/api/dashboard/administrator/team-submissions/send-reminders`
+- Authorization Required: `authorizeAdmin`
+
+Query Params:
+- emails: string[];
+- ccs: string[];
+- subject: string;
+- message: string;
+
+**Response Data:**
+
+```
+{
+  message: string; // e.g. "Reminders sent to 12 teams."
+}
+```
