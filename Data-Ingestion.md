@@ -1,5 +1,5 @@
 ## Overview
-High-level purpose of the ingestion pipeline and how it supports the AI system.
+The purpose of the ingestion pipeline is to transform official, verified Orbital documentation into a structured vector knowledge base that can be reliably queried by the Retrieval-Augmented Generation (RAG) pipeline.
 
 ## Namespace Design
 The Orbital knowledge base is divided into four explicit namespaces, each corresponding to a major category of Orbital information:
