@@ -33,3 +33,13 @@ Files:
 Purpose: Recurring clarifications and common misconceptions
 Files:
 * `faq.md`
+
+## Embeddings
+Chunked text are embedded and stored in a vector database.
+
+Each vector includes:
+* file: Markdown filename
+* namespace: Orbital domain
+* batch: batch index
+* text: original chunked text
+* url: reference link to official documentation
