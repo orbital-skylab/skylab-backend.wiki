@@ -2,9 +2,9 @@
 
 > All AI FAQ responses are generated using a Retrieval-Augmented Generation (RAG) pipeline backed by a curated vector knowledge base.
 >  
-> Official Orbital documentation is ingested offline via the **Data Ingestion & Knowledge Indexing Pipeline**, which serves as the sole ground truth for AI responses.
+> Official Orbital documentation is ingested offline via the **Data Ingestion Pipeline**, which serves as the sole ground truth for AI responses.
 >
-> 📄 See: **[Data Ingestion & Knowledge Indexing](../Project-Requirements/System-Architecture/Data-Ingestion-&-Knowledge-Indexing)**
+> 📄 See: **[Data Ingestion](https://github.com/orbital-skylab/skylab-backend/wiki/Data-Ingestion)**
 
 ## Get all FAQ conversations
 
