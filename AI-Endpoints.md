@@ -1,5 +1,11 @@
 # AI Endpoints
 
+> All AI FAQ responses are generated using a Retrieval-Augmented Generation (RAG) pipeline backed by a curated vector knowledge base.
+>  
+> Official Orbital documentation is ingested offline via the **Data Ingestion & Knowledge Indexing Pipeline**, which serves as the sole ground truth for AI responses.
+>
+> 📄 See: **[Data Ingestion & Knowledge Indexing](../Project-Requirements/System-Architecture/Data-Ingestion-&-Knowledge-Indexing)**
+
 ## Get all FAQ conversations
 
 GET: `/api/ai/faq`
