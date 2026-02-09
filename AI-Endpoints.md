@@ -4,7 +4,7 @@
 >  
 > Official Orbital documentation is ingested offline via the **Data Ingestion Pipeline**, which serves as the sole ground truth for AI responses.
 >
-> 📄 See: **[Data Ingestion](https://github.com/orbital-skylab/skylab-backend/wiki/Data-Ingestion)**
+> See: **[Data Ingestion](https://github.com/orbital-skylab/skylab-backend/wiki/Data-Ingestion)**
 
 ## Get all FAQ conversations
 
