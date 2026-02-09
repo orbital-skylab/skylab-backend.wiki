@@ -1,6 +1,15 @@
 ## Overview
 The purpose of the ingestion pipeline is to transform official, verified Orbital documentation into a structured vector knowledge base that can be reliably queried by the Retrieval-Augmented Generation (RAG) pipeline.
 
+The ingestion pipeline proceeds through the following stages:
+1. Collect relevant Orbital documentation
+1. Group documents into namespaces
+1. Parse Markdown into plaintext
+1. Normalize formatting
+1. Chunk documents into overlapping segments
+1. Generate vector embeddings
+1. Upsert vectors into the Pinecone database
+
 ## Namespace Design
 The Orbital knowledge base is divided into four explicit namespaces, each corresponding to a major category of Orbital information:
 
