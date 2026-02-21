@@ -117,7 +117,8 @@ GET: `/api/deadlines/:deadlineId/questions`
                        question: "Poster Link",
                        desc: "",
                        type: "Url",
-                       isAnonymous: false,
+                       isAnonymous: false,                       
+                       isRequired: false,
                        sectionId: 1,
                        options:[]
                    }]
