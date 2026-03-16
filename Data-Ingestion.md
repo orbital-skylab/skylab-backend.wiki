@@ -49,8 +49,8 @@ Each vector includes:
 When official Orbital documentation is updated or new verified documents become available, they should be parsed and indexed so the RAG system can retrieve them.
 
 ### Workflow for New Documents:
-1. Add the new document to the appropriate source folder.
-2. Assign it to the correct namespace based on its content domain.
+1. Add the new document to the appropriate source folder
+2. Assign it to the correct namespace based on its content domain
 3. Parse the document into plaintext using `npm run faq:parse-docs`
-4. Index the parsed output into the Pinecone vector database using `npm run faq:index-docs`.
+4. Index the parsed output into the Pinecone vector database using `npm run faq:index-docs`
 
