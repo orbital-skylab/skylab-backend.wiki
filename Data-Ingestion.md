@@ -53,4 +53,4 @@ When official Orbital documentation is updated or new verified documents become 
 2. Verify that it belongs to the correct namespace based on its content domain
 3. Parse the document into plaintext using `npm run faq:parse-docs`
 4. Review the parsed output and convert into .md file
-5. Run `npm run faq:index-docs` to chunk, embed, and upsert the updated documents into the Pinecone vector database
+5. Run `npm run faq:index-docs` to chunk, embed, and upsert the updated and existing documents into the Pinecone vector database
