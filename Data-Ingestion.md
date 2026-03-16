@@ -49,7 +49,7 @@ Each vector includes:
 When official Orbital documentation is updated or new verified documents become available, they should be parsed and indexed so the RAG system can retrieve them.
 
 ### Workflow for adding New Documents:
-1. Add the new official document into an appropriate namespace folder in /docs
+1. Add the new official document (in PDF format) into an appropriate namespace folder under the /docs directory
 2. Verify that it belongs to the correct namespace based on its content domain
 3. Parse the document into plaintext using `npm run faq:parse-docs`
 4. Review the parsed output and convert into .md file
