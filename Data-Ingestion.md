@@ -14,7 +14,8 @@ The ingestion pipeline proceeds through the following stages:
 The Orbital knowledge base is divided into four explicit namespaces, each corresponding to a major category of Orbital information:
 
 ### 1. Core Programme
-Purpose: Programme structure, eligibility, grading philosophy  
+Purpose: Programme structure, eligibility, grading philosophy
+
 Files:
 * `programme-structure.md`
 * `levels-of-achievement.md`
@@ -26,11 +27,13 @@ Purpose: Submission requirements and evaluation criteria
 
 ### 3. Timeline & Events
 Purpose: Temporal information and scheduling
+
 Files:
 * `calendar.md`
 
 ### 4. Frequently Asked Questions
-Purpose: Recurring clarifications or answers to questions not covered in other Orbital documents  
+Purpose: Recurring clarifications or answers to questions not covered in other Orbital documents
+
 Files:
 * `faq.md`
 
