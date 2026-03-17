@@ -30,7 +30,7 @@ Files:
 * `calendar.md`
 
 ### 4. Frequently Asked Questions
-Purpose: Recurring clarifications and common misconceptions
+Purpose: Recurring clarifications or answers to questions not covered in other Orbital documents
 Files:
 * `faq.md`
 
