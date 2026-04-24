@@ -41,6 +41,13 @@ Request Body:
 }
 ```
 
+Response Body:
+```
+{
+    message: string; // e.g. "12 was created successfully"
+}
+```
+
 
 ### Get Evaluation Relations (with Filter)
 GET: `/api/relations`
@@ -55,13 +62,9 @@ Response:
 
 ```
 {
-    fromProject?: { // if "from" is supplied
-    
-    },
-    toProject?: { // if "to" is supplied
-    
-    },
-    relations: EvaluationRelation[] // see below
+    fromProject?: Project; // included when query param "from" is provided
+    toProject?: Project;   // included when query param "to" is provided
+    relations: EvaluationRelation[]
 }
 ```
 
@@ -117,9 +120,35 @@ Response Body:
 }
 ```
 
+### Update Evaluation Relation by Relation ID
+PUT: `/api/relations/:relationId`
+
+Request Body:
+```
+{
+    relation: {
+        fromProjectId?: number;
+        toProjectId?: number;
+    }
+}
+```
+
+Response Body:
+```
+{
+    relation: {
+        id: number;
+        fromProjectId: number;
+        toProjectId: number;
+        fromProject: Project;
+        toProject: Project;
+    }
+}
+```
+
 ### Delete Evaluation Relations under an Adviser
 
-DELETE: `api/relations/adviser/:adviserId`
+DELETE: `/api/relations/adviser/:adviserId`
 - Authorization Required: `authorizeAdmin`
 - Currently unused
 
@@ -134,7 +163,7 @@ Response Body:
 
 ### Delete Evaluation Relations of a Project
 
-DELETE: `api/relations/project/:projectId`
+DELETE: `/api/relations/project/:projectId`
 - Authorization Required: `authorizeAdmin` OR `authorizeAdviserOfProject`
 
 Response Body:
