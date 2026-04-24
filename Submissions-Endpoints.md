@@ -106,7 +106,7 @@ Response Body:
 GET: `/api/submissions/adviser/:adviserId/anonymous-questions`
 - Authorization Required: authorizeSignedIn
 
-**Response Body: **
+**Response Body:**
 ```
 {
     deadlines: [
@@ -127,7 +127,7 @@ GET: `/api/submissions/adviser/:adviserId/anonymous-questions`
 POST: `/api/submissions/verify-drive-file`
 - Authorization Required: `authorizeSignedIn`
 
-**Request Body: **
+**Request Body:**
 ```
 {
     "url": "string",
@@ -147,7 +147,7 @@ Notes:
 * if `questionId` is provided, the backend resolves `urlType` and `urlValidationRules` from the question record
 * `urlType` and `urlValidationRules` may be omitted if `questionId` is supplied
 
-**Response Body: **
+**Response Body:**
 ```
 {
     "verified": true,
