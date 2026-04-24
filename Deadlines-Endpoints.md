@@ -12,7 +12,8 @@ POST: `/api/deadlines`
         name: string
         dueBy: dateTime
         type: enum
-        evaluatingDeadlineId?: number; // If type == "Evaluation"
+        evaluatingMilestoneId?: number; // If type == "Evaluation"
+        evaluatorType?: "Adviser | Team | Both"
     }
 }
 ```
@@ -78,6 +79,7 @@ PUT: `/api/deadlines/:deadlineId`
         dueBy?: dateTime
         type?: enum
         evaluatingMilestoneId?: number
+        evaluatorType?: "Adviser | Team | Both"
     }
 }
 ```
