@@ -13,7 +13,7 @@ POST: `/api/deadlines`
         dueBy: dateTime
         type: enum
         evaluatingMilestoneId?: number; // If type == "Evaluation"
-        evaluatorType?: "Adviser | Team | Both"
+        evaluatorType?: "Adviser" | "Team" | "Both"
     }
 }
 ```
@@ -43,6 +43,7 @@ GET: `/api/deadlines`
             type: "Milestone",
             evaluatingMilestoneId: null (if type == "Evaluation", this would be a number)
             evaluating: null (if type == "Evaluation", this would be a Deadline object, refer to the request body of deadline creation for an example)
+            evaluatorType: "Adviser" | "Team" | "Both"
         }
     ]
 ]
@@ -58,12 +59,31 @@ GET: `/api/deadlines/:deadlineId`
 
 ```
 {
-    id: 1,
-    cohortYear: 2022,
-    name: "Milestone 1",
-    desc: "This is the first Milestone",
-    dueBy: "2022-06-18T02:42:34.564Z",
-    type: "Milestone"
+    deadline: {
+        id: 2,
+        cohortYear: 2022,
+        name: "Evaluation 1",
+        desc: "This is the first Evaluation",
+        dueBy: "2022-06-25T02:42:34.564Z",
+        createdOn: "2022-06-08T02:42:34.564Z",
+        updatedAt: "2022-06-09T02:42:34.564Z",
+        type: "Evaluation",
+        evaluatingMilestoneId: 1,
+        evaluatorType: "Both",
+        evaluating: {
+            id: 1,
+            cohortYear: 2022,
+            name: "Milestone 1",
+            desc: "This is the first Milestone",
+            dueBy: "2022-06-18T02:42:34.564Z",
+            createdOn: "2022-06-08T02:42:34.564Z",
+            updatedAt: "2022-06-09T02:42:34.564Z",
+            type: "Milestone",
+            evaluatingMilestoneId: null,
+            evaluatorType: null,
+            evaluating: null
+        }
+    }
 }
 ```
 
@@ -79,7 +99,7 @@ PUT: `/api/deadlines/:deadlineId`
         dueBy?: dateTime
         type?: enum
         evaluatingMilestoneId?: number
-        evaluatorType?: "Adviser | Team | Both"
+        evaluatorType?: "Adviser" | "Team" | "Both"
     }
 }
 ```
