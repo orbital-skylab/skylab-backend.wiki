@@ -54,6 +54,7 @@ GET: `/api/dashboard/student/:studentId/evaluations-feedbacks`
                 type: 'Evaluation' | 'Feedback';
                 dueBy: string; // ISO 8601;
                 evaluatingMilestoneId?: number;
+                evaluatorType?: "Adviser" | "Team" | "Both";
                 ...
             },
             submissions: [
@@ -200,6 +201,7 @@ Query Params:
 - submissionStatus?: SUBMISSION_STATUS; => If not provided, return regardless of status
 - page?: number; => If both page and limit not provided, return all
 - limit?: number;
+- dropped?: boolean;
 
 ```
 enum SUBMISSION_STATUS {
@@ -278,15 +280,175 @@ If `deadlineId` is not provided:
 }
 ```
 
-### Send Submission Reminders
-POST: `/api/dashboard/administrator/team-submissions/send-reminders`
-- Authorization Required: `authorizeAdmin`
+### Fetch collated team submissions
+GET: `/api/dashboard/administrator/team-submissions/collated`
+- Authorization Required: authorizeAdmin
 
 Query Params:
-- emails: string[];
-- ccs: string[];
-- subject: string;
-- message: string;
+
+* cohortYear: number;
+* deadlineId?: number;
+* search?: string;
+* submissionStatus?: SUBMISSION_STATUS;
+* includeAnonymous?: boolean;
+* dropped: boolean;
+
+**Response Data:**
+
+```
+{
+    collated: [
+        {
+            deadline: {
+                id: number;
+                name: string;
+                dueBy: string;
+                type: "Milestone";
+                ...
+            },
+            questions: [
+                {
+                    questionId: number;
+                    sectionId: number;
+                    sectionName: string;
+                    sectionNumber: number;
+                    questionNumber: number;
+                    question: string;
+                    description?: string;
+                    isAnonymous: boolean;
+                    isRequired: boolean;
+                    type: string;
+                    urlType?: string | null;
+                    responses: [
+                        {
+                            projectId: number;
+                            teamName?: string;
+                            projectName: string;
+                            submissionId?: number;
+                            submittedAt?: string;
+                            answer: string;
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    evaluationCollated: [
+        {
+            deadline: {
+                id: number;
+                name: string;
+                dueBy: string;
+                type: "Evaluation";
+                evaluatorType?: "Adviser" | "Team" | "Both";
+                ...
+            },
+            questions: [
+                {
+                    questionId: number;
+                    sectionId: number;
+                    sectionName: string;
+                    sectionNumber: number;
+                    questionNumber: number;
+                    question: string;
+                    description?: string;
+                    isAnonymous: boolean;
+                    isRequired: boolean;
+                    type: string;
+                    urlType?: string | null;
+                    responses: [
+                        {
+                            responseId: string;
+                            evaluateeProjectId: number;
+                            evaluatorType: "Team" | "Adviser";
+                            evaluatorName: string;
+                            evaluateeName: string;
+                            submissionId?: number;
+                            submittedAt?: string;
+                            answer: string;
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+```
+
+### Fetch all evaluation submissions
+GET: `/api/dashboard/administrator/evaluations`
+- Authorization Required: authorizeAdmin
+
+Query params:
+
+* cohortYear: number;
+* deadlineId?: number;
+* search?: string;
+* submissionStatus?: SUBMISSION_STATUS;
+* page?: number;
+* limit?: number;
+* dropped: boolean;
+* evaluatorTypeFilter?: "All" | "Team" | "Adviser";
+
+Response:
+
+- if `deadlineId` is provided: returns evaluation submissions for that deadline
+- if `deadlineId` is not provided: returns all evaluation submissions across evaluation deadlines
+
+**Suggested response shape:**
+
+```
+{
+    submissions: [
+        {
+            relationId: string | number;
+            id?: number;
+            updatedAt?: string;
+            fromProject?: {
+                id: number;
+                name: string;
+                teamName?: string;
+                students: Student[];
+                adviser?: Adviser;
+                mentor?: Mentor;
+                ...
+            };
+            fromUser?: {
+                id: number;
+                name: string;
+                email: string;
+                ...
+            };
+            toProject: {
+                id: number;
+                name: string;
+                teamName?: string;
+                students: Student[];
+                adviser?: Adviser;
+                mentor?: Mentor;
+                ...
+            };
+            submission?: Submission | Submission[];
+        }
+    ]
+}
+```
+
+
+### Send Submission Reminders
+POST: `/api/dashboard/administrator/send-reminders`
+- Authorization Required: `authorizeAdmin`
+
+**Request Body:**
+
+```
+{
+    emails: string[];
+    ccs: string[];
+    subject: string;
+    message: string;
+}
+```
 
 **Response Data:**
 
